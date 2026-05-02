@@ -1,0 +1,1831 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="MetaNest Studio Portfolio - Showcasing our outstanding projects and works">
+    <title>MetaNest Studio - Portfolio</title>
+    <link rel="shortcut icon" href="./asset/img/favicon.png" type="image/x-icon">
+    <link href="./asset/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./asset/css/font-awesome.min.css" rel="stylesheet">
+    <link href="./asset/css/themify-icons.css" rel="stylesheet">
+    <link href="./asset/css/elegant-icons.css" rel="stylesheet">
+    <link href="./asset/css/flaticon-set.css" rel="stylesheet">
+    <link href="./asset/css/magnific-popup.css" rel="stylesheet">
+    <link href="./asset/css/swiper-bundle.min.css" rel="stylesheet">
+    <link href="./asset/css/animate.css" rel="stylesheet">
+    <link href="./asset/css/validnavs.css" rel="stylesheet">
+    <link href="./asset/css/helper.css" rel="stylesheet">
+    <link href="./asset/css/unit-test.css" rel="stylesheet">
+    <link href="./asset/css/style.css" rel="stylesheet">
+    <link href="./style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #3b82f6;
+            --secondary-color: #10b981;
+            --secondary-dark: #059669;
+            --accent-color: #f59e0b;
+            --dark-bg: #0f172a;
+            --dark-secondary: #1e293b;
+            --light-bg: #f8fafc;
+            --light-secondary: #f1f5f9;
+            --text-primary: #0f172a;
+            --text-secondary: #64748b;
+            --text-light: #94a3b8;
+            --white: #ffffff;
+            --gradient-primary: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            --gradient-secondary: linear-gradient(135deg, var(--secondary-color), var(--secondary-dark));
+            --shadow-light: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-medium: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-heavy: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .navbar {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+}
+
+
+.contact-button {
+    background-color: #007bff;
+  color: var(--white);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px; /* Smooth rounded edges like your image */
+  font-size: 16px;
+  font-weight: 600; /* Bold text */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-light);
+  display: inline-block; /* Make sure it's visible */
+}
+
+.contact-button:hover {
+    background-color: #0056b3;
+}
+
+        @media (min-width: 992px) {
+            .contact-button {
+                display: inline-block;
+            }
+        }
+
+        .contact-button a {
+            color: var(--white);
+            text-decoration: none;
+            display: block;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            overflow-x: hidden;
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            background: var(--white) !important;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand h2 {
+            color: var(--text-primary) !important;
+            font-weight: 700;
+        }
+
+        .navbar-brand span {
+            color: var(--primary-color) !important;
+        }
+
+        .navbar-nav .nav-link {
+            color: var(--text-primary) !important;
+            font-weight: 100;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--primary-color) !important;
+        }
+
+        .custom-dropdown {
+  position: relative;
+  list-style: none;
+}
+
+.dropdown-toggle {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 15px;
+  display: inline-block;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 2;
+  position: relative;
+}
+
+/* Dropdown content starts hidden */
+.dropdown-content {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  background-color: #fff;
+  padding: 15px 20px;
+  width: 600px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+  border-radius: 5px;
+  display: none; /* fully hidden by default */
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 30px;
+  transition: all 0.3s ease;
+}
+
+/* Show dropdown only when .active class added */
+.custom-dropdown.active .dropdown-content {
+    display: grid; /* or block for mobile */
+}
+@media (max-width: 991px) {
+    .custom-dropdown.active .dropdown-content {
+        display: block;
+    }
+}
+
+/* Desktop hover behavior */
+@media (min-width: 992px) {
+    .custom-dropdown:hover .dropdown-content {
+        display: grid; /* two-column layout */
+    }
+}
+
+
+/* Dropdown links */
+.dropdown-content a {
+  display: block;
+  white-space: nowrap;
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 10px;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+/* Arrow before each link */
+.dropdown-content a::before {
+  content: '›';
+  margin-right: 6px;
+  color: #111;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+/* Hover effects */
+.dropdown-content a:hover,
+.dropdown-content a:focus,
+.dropdown-content a:active {
+  color: #007bff;
+}
+
+.dropdown-content a:hover::before,
+.dropdown-content a:focus::before,
+.dropdown-content a:active::before {
+  color: #007bff;
+}
+
+.dropdown-arrow {
+  transition: transform 0.3s ease;
+}
+
+.custom-dropdown.active .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 991px) {
+  .contact-button {
+    display: none;
+  }
+
+  .dropdown-content {
+    position: static;
+    width: auto;
+    box-shadow: none;
+    background: transparent;
+    padding: 0 15px;
+    grid-template-columns: 1fr;
+    left: auto;
+    top: auto;
+  }
+
+  .dropdown-content a {
+    color: var(--text-primary);
+    padding: 8px 0;
+  }
+
+  .dropdown-content a::before {
+    content: '- ';
+  }
+
+  .custom-dropdown .dropdown-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-primary);
+  }
+}
+
+@media (max-width: 991px) {
+    .dropdown-content {
+        background-color: #f2f7fc;; /* matches screenshot container color */
+        padding: 10px 15px;
+        border-radius: 6px;
+    }
+
+    .dropdown-content a {
+        font-size: 13px;
+        font-weight: 600;
+        padding: 10px 0;
+        color: #000;
+        background: none; /* remove per-link background */
+    }
+
+    .dropdown-content a::before {
+        content: '›';
+    }
+}
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url('asset/img/8.jpg') no-repeat center center;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+            padding-top: 7rem;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-primary);
+            opacity: 0.2;
+            z-index: 1;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 2rem;
+            animation: fadeInUp 1s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            color: var(--white);
+            background: linear-gradient(135deg, var(--white), #e2e8f0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .breadcrumb {
+            color: var(--white);
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 2rem;
+            font-weight: 600;
+            animation: slideInUp 1s ease 0.3s both;
+
+        }
+
+        .breadcrumb i {
+            margin-right: 0.5rem;
+        }
+
+        .breadcrumb a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Portfolio Section */
+        .portfolio-section {
+            padding: 6rem 0;
+            background: var(--light-bg);
+            position: relative;
+        }
+
+        .portfolio-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: linear-gradient(180deg, var(--white), var(--light-bg));
+        }
+
+        .section-header {
+            text-align: left;
+            margin-bottom: 4rem;
+            animation: fadeInUp 1s ease;
+        }
+
+        .section-subtitle {
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+            position: relative;
+            padding-left: 3rem;
+        }
+
+        .section-subtitle::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 2rem;
+            height: 3px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+
+        .section-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .section-title .highlight {
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-description {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+            line-height: 1.7;
+        }
+
+        /* Portfolio Grid */
+/* Portfolio Grid Layout */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2.5rem;
+    margin-top: 4rem;
+}
+
+/* Card */
+.portfolio-card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    height: 350px; /* Set to a smaller fixed height */
+}
+
+
+/* Default bottom title strip */
+.portfolio-card::after {
+    content: attr(data-title);
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 18px 22px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0));
+    z-index: 5;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    transition: opacity 0.35s ease;
+}
+.portfolio-card:hover::after {
+    opacity: 0;
+}
+
+/* Image */
+.card-image {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures image fits while keeping proportions */
+    object-position: center;
+    display: block;
+    transition: transform 0.6s ease;
+    border-radius: inherit;
+}
+
+/* Zoom on hover */
+.portfolio-card:hover .portfolio-image {
+    transform: scale(1.08);
+}
+
+.card-title {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    z-index: 2;
+}
+
+.portfolio-card:hover .card-title {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+
+/* Hover overlay */
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.85), rgba(0,0,0,0.7));
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease;
+    display: flex;
+    align-items: flex-end;
+    border-radius: inherit;
+}
+
+.portfolio-card:hover .card-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+.overlay-content {
+    width: 100%;
+    padding: 30px 25px;
+    transform: translateY(30px);
+    transition: transform 0.4s ease;
+    display: flex;
+    align-items: center;          /* Align vertically */
+    justify-content: space-between; /* Heading & arrow opposite sides */
+}
+
+.portfolio-card:hover .overlay-content {
+    transform: translateY(0);
+}
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;   /* Space between title and paragraph */
+}
+
+.project-info h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0;
+}
+
+.project-info p {
+    font-size: 14px;
+    color: #e8e8e8;
+    margin: 0;
+}
+
+/* Arrow Box */
+.arrow-box {
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(255,255,255,0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.arrow-box i {
+    font-size: 14px;
+    color: #333;
+    transition: transform 0.3s ease;
+}
+
+.arrow-box:hover {
+    background: #fff;
+    transform: scale(1.1) rotate(45deg);
+    box-shadow: 0 12px 30px rgba(255,255,255,0.3);
+}
+
+.arrow-box:hover i {
+    transform: rotate(-45deg);
+}
+
+/* =========================================================
+   TESTIMONIALS SECTION (Complete CSS)
+   ========================================================= */
+
+/* Section Wrapper */
+.testimonials-style-two-area {
+    --ts2-bg1: #f5f8fc;
+    --ts2-grad-a: #dbeafe;
+    --ts2-grad-b: #f0f4f8;
+    --ts2-card-bg: #ffffff;
+    --ts2-border: #e2e8f0;
+    --ts2-title: #1e293b;
+    --ts2-subtitle: #5b9bd5;
+    --ts2-text: #475569;
+    --ts2-text-light: #64748b;
+    --ts2-star: #f59e0b;
+    --ts2-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    --ts2-shadow-hover: 0 14px 28px rgba(0,0,0,0.08);
+    position: relative;
+    padding: 6rem 0 4.5rem;
+    background: var(--ts2-bg1) !important;
+    overflow: hidden;
+}
+
+.testimonials-style-two-area::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--ts2-grad-a), var(--ts2-grad-b));
+    opacity: .30;
+    pointer-events: none;
+}
+
+/* Heading Styles */
+.testimonials-style-two-area .site-heading .sub-title,
+.testimonials-style-two-area .site-heading .sub-title,
+.site-heading .sub-title {
+    color: var(--ts2-subtitle) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.testimonials-style-two-area .site-heading .title {
+    color: var(--ts2-title) !important;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+/* ============ Swiper Core Alignment ============ */
+/* Swiper already uses display:flex on .swiper-wrapper; make sure slides can auto-height
+   but inside we force equal heights via flex column inside each slide. */
+
+.testimonial-style-two-carousel {
+    position: relative;
+}
+
+.testimonial-style-two-carousel .swiper-wrapper {
+    /* Swiper adds transform; keep it. Just ensure stretch. */
+    align-items: stretch;          /* All slides same vertical baseline */
+}
+
+.testimonial-style-two-carousel .swiper-slide {
+    height: auto !important;       /* Let card define height */
+    display: flex;                 /* So card can stretch full slide */
+    align-items: stretch;
+    padding: 0 5px;                /* Tiny horizontal breathing (optional) */
+    box-sizing: border-box;
+}
+
+/* ============ Card ============ */
+.testimonial-style-two {
+    position: relative;
+    background: var(--ts2-card-bg) !important;
+    border: 1px solid var(--ts2-border);
+    box-shadow: var(--ts2-shadow);
+    border-radius: 20px;
+    padding: 2.5rem 2.75rem 2.3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1.4rem;
+    width: 100%;
+    /* ----- Equal Height Strategy ----- */
+    /* Set a min-height large enough for tallest expected content; adjust if needed */
+    min-height: 330px;
+    height: 100%;
+    transition: box-shadow .35s ease, transform .35s ease, border-color .35s ease;
+}
+
+.testimonial-style-two:hover {
+    box-shadow: var(--ts2-shadow-hover);
+    transform: translateY(-6px);
+    border-color: #d6dee8;
+}
+
+/* Optional subtle decorative quote image (ensure it never pushes layout) */
+.testimonial-style-two > img {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 50px;
+    height: auto;
+    opacity: 0.08;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* ===== Top Info (Title + Stars) ===== */
+.testimonial-style-two .top-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.testimonial-style-two .top-info h3 {
+    margin: 0;
+    font-size: 1.45rem;
+    line-height: 1.25;
+    font-weight: 700;
+    color: var(--ts2-title) !important;
+    background: transparent !important;
+    letter-spacing: .2px;
+}
+
+/* Stars */
+.testimonial-rating {
+    display: flex;
+    gap: 4px;
+    font-size: 0; /* remove gaps */
+}
+
+.testimonial-rating i {
+    color: var(--ts2-star) !important;
+    font-size: 1rem;
+    line-height: 1;
+}
+
+/* ===== Body Text ===== */
+.testimonial-style-two .info {
+    flex-grow: 1;            /* Takes remaining vertical space so footer stays aligned */
+    display: flex;
+}
+
+.testimonial-style-two .info p {
+    margin: 0;
+    color: var(--ts2-text) !important;
+    font-size: 0.98rem;
+    line-height: 1.55;
+    font-weight: 500;
+}
+
+/* ===== Provider / Footer ===== */
+.testimonial-style-two .provider {
+    margin-top: .4rem;
+    padding-top: 1.05rem;
+    border-top: 1px solid #cfd8e3;
+    display: flex;
+    align-items: center;
+}
+
+.testimonial-style-two .provider .content {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.testimonial-style-two .provider .content h4 {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--ts2-title) !important;
+}
+
+.testimonial-style-two .provider .content span {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--ts2-text-light) !important;
+    letter-spacing: .2px;
+}
+
+/* ===== Swiper Pagination (Dots) ===== */
+/* Default (unselected) bullet */
+/* Common bullet base */
+/* Base bullet style */
+.testimonial-style-two-carousel .swiper-pagination-bullet {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid #cbd5e1 !important; /* grey border */
+  background-color: transparent !important;
+  margin: 0 6px !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease;
+}
+
+/* Inner dot for unselected bullets */
+.testimonial-style-two-carousel .swiper-pagination-bullet::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  transform: translate(-50%, -50%);
+  background-color: #cbd5e1 !important; /* grey inner dot */
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+/* Active bullet style */
+.testimonial-style-two-carousel .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  border-color: #2563eb !important; /* blue border */
+}
+
+/* Inner dot for active bullet */
+.testimonial-style-two-carousel .swiper-pagination-bullet.swiper-pagination-bullet-active::after {
+  background-color: #2563eb !important; /* blue inner dot */
+}
+
+
+/* ===== Responsive Tweaks ===== */
+@media (max-width: 1200px) {
+    .testimonial-style-two {
+        padding: 2.2rem 2.2rem 2rem;
+    }
+    .testimonial-style-two .top-info h3 {
+        font-size: 1.35rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .testimonial-style-two-area {
+        padding: 5.2rem 0 3.8rem;
+    }
+    .testimonial-style-two {
+        min-height: 310px;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonial-style-two {
+        padding: 2rem 2rem 1.85rem;
+        min-height: 300px;
+    }
+    .testimonial-style-two .top-info h3 {
+        font-size: 1.25rem;
+    }
+    .testimonial-style-two .info p {
+        font-size: 0.95rem;
+    }
+    .testimonial-style-two .provider .content h4 {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 575px) {
+    .testimonial-style-two {
+        min-height: 0;            /* Allow natural height on very small screens */
+    }
+    .testimonial-style-two .info p {
+        line-height: 1.5;
+    }
+}
+
+/* =========================================================
+   OPTIONAL: Text Clamp (Truncate long testimonials)
+   Uncomment if you want to force same visual height by limiting lines.
+   ========================================================= */
+/*
+.testimonial-style-two .info p {
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+*/
+
+
+        /* Footer */
+        /* footer {
+            background: var(--dark-bg) !important;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-primary);
+            opacity: 0.03;
+        }
+
+        footer h2 span {
+            color: var(--primary-light) !important;
+        }
+
+        footer .widget-title {
+            color: var(--white) !important;
+            font-weight: 700;
+        }
+
+        footer a {
+            color: var(--text-light) !important;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--primary-light) !important;
+        }
+
+        .footer-social li a {
+            background: rgba(255, 255, 255, 0.1) !important;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .footer-social li a:hover {
+            background: var(--gradient-primary) !important;
+            border-color: var(--primary-color);
+            transform: translateY(-3px);
+        } */
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            .portfolio-card {
+                height: 350px;
+            }
+
+            .section-header {
+                margin-bottom: 3rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .breadcrumb {
+                padding: 0.5rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--dark-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 4px solid rgba(37, 99, 235, 0.2);
+            border-top: 4px solid var(--primary-color);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Scroll to top button */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            border: none;
+            border-radius: 50%;
+            color: var(--white);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-heavy);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div id="preloader" style="display: none;">
+            <div class="tranzi-loader-inner">
+                <div class="tranzi-loader">
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                </div>
+            </div>
+        </div>
+
+
+        <header>
+
+            <nav class="navbar mobile-sidenav navbar-sticky navbar-default validnavs navbar-fixed dark on menu-center no-full sticked"
+                style="position: fixed; top: 0; left: 0; width: 100%; z-index: 999; background-color: #fff;">
+                <div class="container d-flex justify-content-between align-items-center">
+
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                            <i class="fa fa-bars"></i>
+                        </button>
+                        <a class="navbar-brand" href="/">
+                            <h2 class="mb-0" style="font-size: 24px;"><span
+                                    style=" color:var(--color-primary);">METANEST</span> STUDIO</h2>
+                            <!-- <img src="./asset/img/logo.png" class="logo" alt="Logo"> -->
+                        </a>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbar-menu">
+
+                        <div class="collapse-header">
+                            <!-- <img src="./asset/img/logo.png" alt="Logo"> -->
+                            <button type="button" class="navbar-toggle" data-toggle="collapse"
+                                data-target="#navbar-menu">
+                                <i class="bi bi-x"></i>
+
+                            </button>
+                        </div>
+
+
+                        <ul class="nav navbar-nav navbar-center" data-in="fadeInDown" data-out="fadeOutUp">
+
+                            <li class="">
+                                <a href="/">Home</a>
+                            </li>
+
+                            <li class="">
+                                <a href="./about.html">About</a>
+                            </li>
+
+                            <li class="custom-dropdown" id="servicesDropdown">
+                                <a href="#" class="dropdown-toggle">
+                                  Services <i class="fas fa-chevron-down dropdown-arrow"></i>
+
+                                </a>
+                                <div class="dropdown-content">
+                                  <a href="./service.html">Mobile App Development</a>
+                                  <a href="./service.html">iOS App Development</a>
+                                  <a href="./service.html">CMS Development</a>
+                                  <a href="./service.html">Internet of Things (IoT)</a>
+                                  <a href="./service.html">Block Chain App Development</a>
+                                  <a href="./service.html">UI-UX Design</a>
+                                  <a href="./service.html">Web Development</a>
+                                  <a href="./service.html">AR VR App Development</a>
+                                  <a href="./service.html">Android App Development</a>
+                                </div>
+                              </li>
+
+
+
+
+                            <li class="">
+                                <a href="./portfolio.html">
+                                    Portfolio</a>
+                            </li>
+                            <li class="">
+                                <a href="./blog.html">
+                                    Blog</a>
+                            </li>
+                            <li><a href="./contact.html">contact</a></li>
+                        </ul>
+                    </div>
+
+                    <button class="contact-button">
+                        <a href="./contact.html">Get in Touch</a>
+                    </button>
+                </div>
+                <div class="overlay-screen"></div>
+            </nav>
+        </header>
+
+         <!-- Hero Section -->
+            <div class="breadcrumb-area bg-cover shadow theme-hard text-center text-light"
+            style="background-image: url(./asset/img/8.jpg); margin-top: 113px;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <h1>Our Portfolio</h1>
+                        <ul class="breadcrumb">
+                            <li><a href="##"><i class="fas fa-home"></i> Home</a></li>
+                            <li>Portfolio</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio-section" id="portfolio">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <div class="section-subtitle">Our Portfolio</div>
+                    <h2 class="section-title">Our Outstanding<br>Latest <span class="highlight">Portfolio</span> & Works</h2>
+                    <p class="section-description">
+                        We've developed customized, innovative solutions for our clients, delivering exceptional results on time. Explore our diverse range of successful projects and see how we bring ideas to life.
+                    </p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <div class="portfolio-card fade-in" data-delay="100">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="HR Management System" class="portfolio-image">
+                            <h3 class="card-title">HR Management</h3>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-info">
+                                        <h3 class="project-title">HR Management</h3>
+                                        <p class="project-category">Human Resources Operations</p>
+                                    </div>
+                                    <div class="arrow-box">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card fade-in" data-delay="200">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Smart Bulb Application" class="portfolio-image">
+                            <h3 class="card-title">Smart Bulb App</h3>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-info">
+                                        <h3 class="project-title">Smart Bulb App</h3>
+                                        <p class="project-category">IoT Mobile Application</p>
+                                    </div>
+                                    <div class="arrow-box">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card fade-in" data-delay="300">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="GoLife Platform" class="portfolio-image">
+                            <h3 class="card-title">GoLife Platform</h3>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-info">
+                                        <h3 class="project-title">GoLife Platform</h3>
+                                        <p class="project-category">Work-Life Balance Solution</p>
+                                    </div>
+                                    <div class="arrow-box">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card fade-in" data-delay="400">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Design System" class="portfolio-image">
+                            <h3 class="card-title">Design System</h3>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-info">
+                                        <h3 class="project-title">Design System</h3>
+                                        <p class="project-category">UI/UX Design Framework</p>
+                                    </div>
+                                    <div class="arrow-box">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card fade-in" data-delay="500">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Genie Chat Application" class="portfolio-image">
+                            <h3 class="card-title">Genie Chat</h3>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-info">
+                                        <h3 class="project-title">Genie Chat</h3>
+                                        <p class="project-category">Real-time Messaging Platform</p>
+                                    </div>
+                                    <div class="arrow-box">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card fade-in" data-delay="600">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="PhotoLondon Platform" class="portfolio-image">
+                            <h3 class="card-title">PhotoLondon</h3>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-info">
+                                        <h3 class="project-title">PhotoLondon</h3>
+                                        <p class="project-category">Photography Showcase Platform</p>
+                                    </div>
+                                    <div class="arrow-box">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card fade-in" data-delay="700">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="E-commerce Solution" class="portfolio-image">
+                            <h3 class="card-title">E-Commerce Hub</h3>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-info">
+                                        <h3 class="project-title">E-Commerce Hub</h3>
+                                        <p class="project-category">Online Shopping Platform</p>
+                                    </div>
+                                    <div class="arrow-box">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card fade-in" data-delay="800">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="FinTech Application" class="portfolio-image">
+                            <h3 class="card-title">FinTech Pro</h3>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-info">
+                                        <h3 class="project-title">FinTech Pro</h3>
+                                        <p class="project-category">Financial Technology Solution</p>
+                                    </div>
+                                    <div class="arrow-box">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card fade-in" data-delay="900">
+                        <div class="card-image">
+                            <img src="asset/img/banner1.jpg" alt="Healthcare App" class="portfolio-image">
+                            <h3 class="card-title">HealthCare+</h3>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-info">
+                                        <h3 class="project-title">HealthCare+</h3>
+                                        <p class="project-category">Medical Management System</p>
+                                    </div>
+                                    <div class="arrow-box">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Testimonials Section -->
+        <div class="testimonials-style-two-area bg-dark default-padding-top half-shape-light-bottom pb-5" style="background-image: url(./asset/img/34.png);">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <div class="site-heading text-light text-center">
+                            <h4 class="sub-title">Client Testimonials</h4>
+                            <h2 class="title split-text">
+                                <div class="line" style="display: block; text-align: center; position: relative;">
+                                    <div style="position: relative; display: inline-block;">Client</div>
+                                    <div style="position: relative; display: inline-block;">Feedback</div>
+                                </div>
+                            </h2>
+                            <div class="devider"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="testimonial-style-two-carousel swiper wow fadeInUp" data-wow-delay="100ms">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="testimonial-style-two">
+                                        <div class="top-info">
+                                            <h3>Exceptional Service</h3>
+                                            <div class="testimonial-rating">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="info">
+                                            <p>
+                                                MetaNest Studio delivered beyond our expectations. Their attention to detail and innovative approach transformed our vision into reality. The team's professionalism and technical expertise made the entire process seamless and enjoyable.
+                                            </p>
+                                        </div>
+                                        <div class="provider">
+                                            <div class="content">
+                                                <h4>Aleesha Brown</h4>
+                                                <span>CEO, TechCorp USA</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="testimonial-style-two">
+                                        <div class="top-info">
+                                            <h3>Outstanding Results</h3>
+                                            <div class="testimonial-rating">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="info">
+                                            <p>
+                                                Working with MetaNest Studio was a game-changer for our business. They understood our requirements perfectly and delivered a solution that exceeded all our expectations. Highly recommended for any development project.
+                                            </p>
+                                        </div>
+                                        <div class="provider">
+                                            <div class="content">
+                                                <h4>Kevin Martin</h4>
+                                                <span>Founder, InnovateLab Australia</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="testimonial-style-two">
+                                        <div class="top-info">
+                                            <h3>Highly Professional</h3>
+                                            <div class="testimonial-rating">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="info">
+                                            <p>
+                                                The team at MetaNest Studio is incredibly talented and professional. They delivered our project on time and within budget, with exceptional quality. Their ongoing support has been invaluable to our success.
+                                            </p>
+                                        </div>
+                                        <div class="provider">
+                                            <div class="content">
+                                                <h4>Sarah Albert</h4>
+                                                <span>CTO, Digital Solutions Inc.</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-light bg-cover" style="background-image: url(./asset/img/banner-8.jpg);">
+            <div class="footer-shape">
+                <div class="item">
+                    <img src="./asset/img/7(1).png" alt="Shape">
+                </div>
+                <div class="item">
+                    <img src="./asset/img/9.png" alt="Shape">
+                </div>
+            </div>
+            <div class="container">
+                <div class="f-items relative pt-70 pb-120 pt-xs-0 pb-xs-50">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 footer-item pr-50 pr-xs-15">
+                            <div class="f-item about">
+                                <h2><span style=" color:var(--color-primary);">MetaNest</span> Studio</h2>
+                                <!-- <img class="logo" src="./asset/img/logo-light-solid.png" alt="Logo"> -->
+                                <p>
+                                    We are committed to delivering exceptional quality and innovative solutions that
+                                    exceed your expectations. Your satisfaction is our priority.
+                                </p>
+                                <div class="opening-hours">
+                                    <h5>Opening Hours</h5>
+                                    <ul>
+                                        <li>
+                                            <div class="working-day">Monday – Sunday:</div>
+                                            <div class="marker"></div>
+                                            <div class="working-hour">8am - 10pm</div>
+                                        </li>
+                                        <li>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 footer-item">
+                            <div class="f-item link">
+                                <h4 class="widget-title">Main Menu</h4>
+                                <ul>
+                                    <li>
+                                        <a href="/">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="./about.html">About</a>
+                                    </li>
+                                    <li>
+                                        <a href="./service.html">Services</a>
+                                    </li>
+                                    <li>
+                                        <a href="./portfolio.html">Portfolio</a>
+                                    </li>
+                                    <li>
+                                        <a href="./contact.html">Contact</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 footer-item">
+                            <div class="f-item link">
+                                <h4 class="widget-title">Our Services</h4>
+                                <ul>
+                                    <li><a href="#">UI-UX Design</a></li>
+                                    <li><a href="#">CMS Development</a></li>
+                                    <li><a href="#">Mobile App Development</a></li>
+                                    <li><a href="#">Internet of Things (IOT)</a></li>
+                                    <li><a href="#">BlockChain Development</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 footer-item">
+                            <h4 class="widget-title">Follow Us</h4>
+                            <p>
+                                Stay connected with us on social media for the latest updates, insights, and
+                                behind-the-scenes moments.
+                            </p>
+                            <ul class="footer-social">
+
+
+                                <li>
+                                    <a href="https://www.upwork.com/freelancers/~01c87fe42aa725bd86?mp_source=share
+Lovish4:01 pm">
+                                        <i class="fab fa-upwork"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.freelancer.com/u/lovishverma111">
+                                        <img src="./asset/img/icon.svg" alt="Icon" width="22" height="22">
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.linkedin.com/in/lovish-verma-dev/">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://github.com/lovishverma147">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.fiverr.com/s/NNL3KWV" target="_blank">
+                                        <img src="./asset/img/fiverr.svg" alt="Icon" width="18" height="18"
+                                            style="margin-bottom: 5px;">
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </footer>
+
+        <!-- Scroll to Top Button -->
+        <button class="scroll-top" id="scrollTop">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+        <!-- Scripts -->
+        <script src="./asset/js/jquery-3.7.1.min.js"></script>
+        <script src="./asset/js/bootstrap.bundle.min.js"></script>
+        <script src="./asset/js/jquery.appear.js"></script>
+        <script src="./asset/js/jquery.easing.min.js"></script>
+        <script src="./asset/js/jquery.magnific-popup.min.js"></script>
+        <script src="./asset/js/swiper-bundle.min.js"></script>
+        <script src="./asset/js/wow.min.js"></script>
+        <script src="./asset/js/progress-bar.min.js"></script>
+        <script src="./asset/js/circle-progress.js"></script>
+        <script src="./asset/js/isotope.pkgd.min.js"></script>
+        <script src="./asset/js/imagesloaded.pkgd.min.js"></script>
+        <script src="./asset/js/count-to.js"></script>
+        <script src="./asset/js/YTPlayer.min.js"></script>
+        <script src="./asset/js/validnavs.js"></script>
+        <script src="./asset/js/gsap.js"></script>
+        <script src="./asset/js/ScrollTrigger.min.js"></script>
+        <script src="./asset/js/SplitText.min.js"></script>
+        <script src="./asset/js/main.js"></script>
+
+        <script>
+            // Loading Screen
+            window.addEventListener('load', function() {
+                setTimeout(() => {
+                    document.getElementById('loading').classList.add('hidden');
+                }, 1000);
+            });
+
+            // Smooth Scrolling
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Scroll Animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const delay = entry.target.dataset.delay || 0;
+                        setTimeout(() => {
+                            entry.target.classList.add('visible');
+                        }, delay);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Portfolio Card Click Events
+            document.querySelectorAll('.portfolio-card').forEach(card => {
+                card.addEventListener('click', function() {
+                    const title = this.querySelector('.project-title').textContent;
+                    // You can replace this with actual navigation logic
+                    console.log(`Opening ${title} project...`);
+                });
+            });
+
+            // Parallax Effect for Hero
+            window.addEventListener('scroll', function() {
+                const scrolled = window.pageYOffset;
+                const hero = document.querySelector('.hero');
+                const rate = scrolled * -0.3;
+                if (hero) {
+                    hero.style.transform = `translateY(${rate}px)`;
+                }
+            });
+
+            // Scroll to Top Button
+            const scrollTopBtn = document.getElementById('scrollTop');
+
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    scrollTopBtn.classList.add('visible');
+                } else {
+                    scrollTopBtn.classList.remove('visible');
+                }
+            });
+
+            scrollTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Enhanced hover effects
+            document.querySelectorAll('.portfolio-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-12px) scale(1.02)';
+                });
+
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+
+            // Initialize Swiper for testimonials
+            if (typeof Swiper !== 'undefined') {
+                new Swiper('.testimonial-style-two-carousel', {
+                    slidesPerView: 1,
+                    spaceBetween: 30,
+                    loop: true,
+                    autoplay: {
+                        delay: 5000,
+                        disableOnInteraction: false,
+                    },
+                    pagination: {
+                        el: '.swiper-pagination',
+                        clickable: true,
+                    },
+                    breakpoints: {
+                        768: {
+                            slidesPerView: 2,
+                        },
+                        1024: {
+                            slidesPerView: 2,
+                        }
+                    }
+                });
+            }
+        </script>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+            <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+        <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href && href.length > 1) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const delay = entry.target.dataset.delay || 0;
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, parseInt(delay));
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Portfolio Card Click Events
+        document.querySelectorAll('.portfolio-card').forEach(card => {
+            card.addEventListener('click', function () {
+                const titleEl = this.querySelector('.project-title');
+                const title = titleEl ? titleEl.textContent : 'Untitled';
+                console.log(`Opening ${title} project...`);
+                // Add navigation logic here if needed
+            });
+        });
+
+        // Parallax Effect for Hero
+        window.addEventListener('scroll', function () {
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                const rate = window.pageYOffset * -0.3;
+                hero.style.transform = `translateY(${rate}px)`;
+            }
+        });
+
+        // Scroll to Top Button
+        const scrollTopBtn = document.getElementById('scrollTop');
+        if (scrollTopBtn) {
+            window.addEventListener('scroll', function () {
+                if (window.pageYOffset > 300) {
+                    scrollTopBtn.classList.add('visible');
+                } else {
+                    scrollTopBtn.classList.remove('visible');
+                }
+            });
+
+            scrollTopBtn.addEventListener('click', function () {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // Enhanced Hover Effects
+        document.querySelectorAll('.portfolio-card').forEach(card => {
+            card.addEventListener('mouseenter', function () {
+                this.style.transform = 'translateY(-12px) scale(1.02)';
+            });
+
+            card.addEventListener('mouseleave', function () {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Mobile menu close on link click (Bootstrap)
+        document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+            link.addEventListener('click', function () {
+                const navbarCollapse = document.getElementById('navbarNav');
+                if (navbarCollapse && typeof bootstrap !== 'undefined') {
+                    const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false });
+                    bsCollapse.hide();
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', function () {
+            if (navbar) {
+                if (window.scrollY > 50) {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                    navbar.style.backdropFilter = 'blur(10px)';
+                } else {
+                    navbar.style.background = 'var(--white)';
+                    navbar.style.backdropFilter = 'blur(10px)';
+                }
+            }
+        });
+    });
+</script>
+<script>
+  const servicesDropdown = document.getElementById("servicesDropdown");
+  const toggleLink = servicesDropdown.querySelector(".dropdown-toggle");
+
+  toggleLink.addEventListener("click", function (e) {
+    e.preventDefault();
+    servicesDropdown.classList.toggle("active");
+  });
+</script>
+
+    </div>
+</body>
+</html>

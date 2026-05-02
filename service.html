@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="">
+    <title>MetaNest Studio</title>
+    <link rel="shortcut icon" href="./asset/img/favicon.png" type="image/x-icon">
+    <link href="./asset/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./asset/css/font-awesome.min.css" rel="stylesheet">
+    <link href="./asset/css/themify-icons.css" rel="stylesheet">
+    <link href="./asset/css/elegant-icons.css" rel="stylesheet">
+    <link href="./asset/css/flaticon-set.css" rel="stylesheet">
+    <link href="./asset/css/magnific-popup.css" rel="stylesheet">
+    <link href="./asset/css/swiper-bundle.min.css" rel="stylesheet">
+    <link href="./asset/css/animate.css" rel="stylesheet">
+    <link href="./asset/css/validnavs.css" rel="stylesheet">
+    <link href="./asset/css/helper.css" rel="stylesheet">
+    <link href="./asset/css/unit-test.css" rel="stylesheet">
+    <link href="./asset/css/style.css" rel="stylesheet">
+    <link href="./style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #3b82f6;
+            --secondary-color: #10b981;
+            --secondary-dark: #059669;
+            --accent-color: #f59e0b;
+            --dark-bg: #0f172a;
+            --dark-secondary: #1e293b;
+            --light-bg: #f8fafc;
+            --light-secondary: #f1f5f9;
+            --text-primary: #0f172a;
+            --text-secondary: #64748b;
+            --text-light: #94a3b8;
+            --white: #ffffff;
+            --gradient-primary: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            --gradient-secondary: linear-gradient(135deg, var(--secondary-color), var(--secondary-dark));
+            --shadow-light: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-medium: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-heavy: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .navbar {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+}
+
+
+.contact-button {
+    background-color: #007bff;
+  color: var(--white);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px; /* Smooth rounded edges like your image */
+  font-size: 16px;
+  font-weight: 600; /* Bold text */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-light);
+  display: inline-block; /* Make sure it's visible */
+}
+
+.contact-button:hover {
+    background-color: #0056b3;
+}
+
+        @media (min-width: 992px) {
+            .contact-button {
+                display: inline-block;
+            }
+        }
+
+        .contact-button a {
+            color: var(--white);
+            text-decoration: none;
+            display: block;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            overflow-x: hidden;
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            background: var(--white) !important;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand h2 {
+            color: var(--text-primary) !important;
+            font-weight: 700;
+        }
+
+        .navbar-brand span {
+            color: var(--primary-color) !important;
+        }
+
+        .navbar-nav .nav-link {
+            color: var(--text-primary) !important;
+            font-weight: 100;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--primary-color) !important;
+        }
+
+        .custom-dropdown {
+  position: relative;
+  list-style: none;
+}
+
+.dropdown-toggle {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 15px;
+  display: inline-block;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 2;
+  position: relative;
+}
+
+/* Dropdown content starts hidden */
+.dropdown-content {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  background-color: #fff;
+  padding: 15px 20px;
+  width: 600px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+  border-radius: 5px;
+  display: none; /* fully hidden by default */
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 30px;
+  transition: all 0.3s ease;
+}
+
+/* Show dropdown only when .active class added */
+.custom-dropdown.active .dropdown-content {
+    display: grid; /* or block for mobile */
+}
+@media (max-width: 991px) {
+    .custom-dropdown.active .dropdown-content {
+        display: block;
+    }
+}
+
+/* Desktop hover behavior */
+@media (min-width: 992px) {
+    .custom-dropdown:hover .dropdown-content {
+        display: grid; /* two-column layout */
+    }
+}
+
+
+/* Dropdown links */
+.dropdown-content a {
+  display: block;
+  white-space: nowrap;
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 10px;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+/* Arrow before each link */
+.dropdown-content a::before {
+  content: '›';
+  margin-right: 6px;
+  color: #111;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+/* Hover effects */
+.dropdown-content a:hover,
+.dropdown-content a:focus,
+.dropdown-content a:active {
+  color: #007bff;
+}
+
+.dropdown-content a:hover::before,
+.dropdown-content a:focus::before,
+.dropdown-content a:active::before {
+  color: #007bff;
+}
+
+.dropdown-arrow {
+  transition: transform 0.3s ease;
+}
+
+.custom-dropdown.active .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 991px) {
+  .contact-button {
+    display: none;
+  }
+
+  .dropdown-content {
+    position: static;
+    width: auto;
+    box-shadow: none;
+    background: transparent;
+    padding: 0 15px;
+    grid-template-columns: 1fr;
+    left: auto;
+    top: auto;
+  }
+
+  .dropdown-content a {
+    color: var(--text-primary);
+    padding: 8px 0;
+  }
+
+  .dropdown-content a::before {
+    content: '- ';
+  }
+
+  .custom-dropdown .dropdown-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-primary);
+  }
+}
+
+@media (max-width: 991px) {
+    .dropdown-content {
+        background-color: #f2f7fc;; /* matches screenshot container color */
+        padding: 10px 15px;
+        border-radius: 6px;
+    }
+
+    .dropdown-content a {
+        font-size: 13px;
+        font-weight: 600;
+        padding: 10px 0;
+        color: #000;
+        background: none; /* remove per-link background */
+    }
+
+    .dropdown-content a::before {
+        content: '›';
+    }
+}
+
+         /* Footer */
+         /* footer {
+            background: var(--dark-bg) !important;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-primary);
+            opacity: 0.03;
+        }
+
+        footer h2 span {
+            color: var(--primary-light) !important;
+        }
+
+        footer .widget-title {
+            color: var(--white) !important;
+            font-weight: 700;
+        }
+
+        footer a {
+            color: var(--text-light) !important;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--primary-light) !important;
+        }
+
+        .footer-social li a {
+            background: rgba(255, 255, 255, 0.1) !important;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .footer-social li a:hover {
+            background: var(--gradient-primary) !important;
+            border-color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+   */
+</style>
+
+</head>
+
+
+<body cz-shortcut-listen="true">
+    <div class="wrapper">
+
+        <div id="preloader" style="display: none;">
+            <div class="tranzi-loader-inner">
+                <div class="tranzi-loader">
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <header>
+
+            <nav class="navbar mobile-sidenav navbar-sticky navbar-default validnavs navbar-fixed dark on menu-center no-full sticked"
+                style="position: fixed; top: 0; left: 0; width: 100%; z-index: 999; background-color: #fff;">
+                <div class="container d-flex justify-content-between align-items-center">
+
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                            <i class="fa fa-bars"></i>
+                        </button>
+                        <a class="navbar-brand" href="/">
+                            <h2 class="mb-0" style="font-size: 24px;"><span
+                                    style=" color:var(--color-primary);">METANEST</span> STUDIO</h2>
+                            <!-- <img src="./asset/img/logo.png" class="logo" alt="Logo"> -->
+                        </a>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbar-menu">
+
+                        <div class="collapse-header">
+                            <!-- <img src="./asset/img/logo.png" alt="Logo"> -->
+                            <button type="button" class="navbar-toggle" data-toggle="collapse"
+                                data-target="#navbar-menu">
+                                <i class="bi bi-x"></i>
+
+                            </button>
+                        </div>
+
+
+                        <ul class="nav navbar-nav navbar-center" data-in="fadeInDown" data-out="fadeOutUp">
+
+                            <li class="">
+                                <a href="/">Home</a>
+                            </li>
+
+                            <li class="">
+                                <a href="./about.html">About</a>
+                            </li>
+
+                            <li class="custom-dropdown" id="servicesDropdown">
+                                <a href="#" class="dropdown-toggle">
+                                  Services <i class="fas fa-chevron-down dropdown-arrow"></i>
+
+                                </a>
+                                <div class="dropdown-content">
+                                  <a href="./service.html">Mobile App Development</a>
+                                  <a href="./service.html">iOS App Development</a>
+                                  <a href="./service.html">CMS Development</a>
+                                  <a href="./service.html">Internet of Things (IoT)</a>
+                                  <a href="./service.html">Block Chain App Development</a>
+                                  <a href="./service.html">UI-UX Design</a>
+                                  <a href="./service.html">Web Development</a>
+                                  <a href="./service.html">AR VR App Development</a>
+                                  <a href="./service.html">Android App Development</a>
+                                </div>
+                              </li>
+
+
+
+
+                            <li class="">
+                                <a href="./portfolio.html">
+                                    Portfolio</a>
+                            </li>
+                            <li class="">
+                                <a href="./blog.html">
+                                    Blog</a>
+                            </li>
+                            <li><a href="./contact.html">contact</a></li>
+                        </ul>
+                    </div>
+
+                    <button class="contact-button">
+                        <a href="./contact.html">Get in Touch</a>
+                    </button>
+
+
+                </div>
+                <div class="overlay-screen"></div>
+            </nav>
+        </header>
+
+
+<div class="breadcrumb-area bg-cover shadow theme-hard text-center text-light"
+            style="background-image: url(./asset/img/8.jpg); margin-top: 113px;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <h1>Our Services</h1>
+                        <ul class="breadcrumb">
+                            <li><a href="https://validthemes.net/site-template/tekni/services-4.html#"><i
+                                        class="fas fa-home"></i> Home</a></li>
+                            <li>Services</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="services-style-three-area default-padding-top half-bg-dark"
+            style="background-image: url(./asset/img/52.png);">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 offset-lg-3">
+                        <div class="site-heading text-center">
+                            <h4 class="sub-title">What we do</h4>
+                            <h2 class="title split-text">
+                                <div class="line" style="display: block; text-align: center;">
+                                    <div>Technical solutions that</div>
+                                </div>
+                                <div class="line" style="display: block; text-align: center;">
+                                    <div>help Techbusiness.</div>
+                                </div>
+                            </h2>
+                            <div class="devider"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container container-stage">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="services-carousel swiper wow fadeInUp" data-wow-delay="100ms">
+                            <div class="swiper-wrapper">
+
+                                <!-- Services List -->
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Development</a></h3>
+                                            <p>Comprehensive software development services tailored to your needs.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">CMS Development</a></h3>
+                                            <p>Efficient content management system development for easy website control.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Web Development</a></h3>
+                                            <p>Building responsive and modern websites with best technologies.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">iOS App Development</a></h3>
+                                            <p>Creating sleek and efficient mobile apps for the iOS platform.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">AR VR App Development</a></h3>
+                                            <p>Developing immersive Augmented and Virtual Reality applications.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Mobile App Development</a></h3>
+                                            <p>End-to-end mobile app development services for multiple platforms.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Android App Development</a></h3>
+                                            <p>Custom Android applications with high performance and great UX.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Internet of Things (IoT)</a></h3>
+                                            <p>Innovative IoT solutions connecting devices and systems seamlessly.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Blockchain App Development</a></h3>
+                                            <p>Secure and decentralized blockchain application development services.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Designing</a></h3>
+                                            <p>Creative design services to bring your brand and ideas to life.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">UI-UX Design</a></h3>
+                                            <p>User interface and experience design to ensure engagement and usability.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Website Design</a></h3>
+                                            <p>Stylish and modern website designs that reflect your brand identity.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Website Redesign</a></h3>
+                                            <p>Revamping your existing website for better performance and aesthetics.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Figma To HTML</a></h3>
+                                            <p>Converting your Figma designs into clean, semantic, and responsive HTML.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Figma To Wordpress</a></h3>
+                                            <p>Transforming Figma designs into fully functional WordPress websites.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide" style="width: 369.444px; margin-right: 30px;">
+                                    <div class="services-style-three">
+                                        <div class="info">
+                                            <h3><a href="services-details.html">Figma To React</a></h3>
+                                            <p>Converting Figma designs into dynamic and reusable React components.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- Navigation -->
+                            <div class="services-swiper-nav">
+                                <div class="services-pagination swiper-pagination-fraction">
+                                    <span class="swiper-pagination-current">1</span> / <span
+                                        class="swiper-pagination-total">15</span>
+                                </div>
+                                <div class="services-button-prev" tabindex="0" role="button"
+                                    aria-label="Previous slide"></div>
+                                <div class="services-button-next" tabindex="0" role="button" aria-label="Next slide">
+                                </div>
+                            </div>
+
+                            <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+     
+
+
+        <div class="process-style-two-area default-padding bottom-less bg-dark text-light">
+            <div class="shape">
+                <img src="./asset/img/46.png" alt="Image Not Found">
+            </div>
+            <div class="container">
+                <div class="left-heading">
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <h4 class="sub-title">Work Process</h4>
+                            <h2 class="title">Simple & Effective Steps to Success</h2>
+                        </div>
+                        <div class="col-lg-6 offset-lg-2">
+                            <p>
+                                We follow a streamlined process that ensures clarity, collaboration, and quality
+                                delivery. From understanding your needs to delivering cutting-edge solutions, our
+                                approach is designed to exceed expectations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <!-- Step 1 -->
+                    <div class="col-lg-4 col-md-6 mb-30">
+                        <div class="process-style-two">
+                            <span>01</span>
+                            <h4>Consultation & Planning</h4>
+                            <p>
+                                We begin by understanding your goals and requirements to craft a tailored strategy that
+                                aligns with your vision.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="col-lg-4 col-md-6 mb-30">
+                        <div class="process-style-two">
+                            <span>02</span>
+                            <h4>Design & Development</h4>
+                            <p>
+                                Our expert team designs and develops innovative solutions with a focus on usability,
+                                performance, and scalability.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="col-lg-4 col-md-6 mb-30">
+                        <div class="process-style-two">
+                            <span>03</span>
+                            <h4>Delivery & Support</h4>
+                            <p>
+                                We deliver the final product on time and provide ongoing support to ensure your success
+                                and satisfaction.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+       <div class="services-style-one-area default-padding bg-gray bg-cover"
+            style="background-image: url(./asset/img/bannerbg1.jpg);">
+            <div class="center-shape" style="background-image: url(./asset/img/bgsection.png);"></div>
+            <div class="service-style-one-items">
+                <div class="container">
+
+                    <div class="row align-center">
+                        <!-- Single Item -->
+                        <div class="col-lg-12 mb-30 mb-xs-50 mb-md-50">
+                            <h4 class="sub-title">Our Services</h4>
+                            <h2 class="title split-text">
+                                <div class="line" style="display: block; text-align: start; position: relative;">
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Excellence</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        in</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                       Service,</div>
+                                </div>
+                                <div class="line" style="display: block; text-align: start; position: relative;">
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Designed</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Around</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Your</div>
+                                        <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Goals</div>
+                                </div>
+                            </h2>
+                            <a class="btn btn-theme btn-md radius animation wow fadeInUp" href="#"
+                                style="visibility: visible; animation-name: fadeInUp;">View all services</a>
+                        </div>
+                        <!-- Single Item -->
+                        <!-- Single Item -->
+                        
+                    </div>
+
+                    <div class="row align-center">
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp"
+                                style="visibility: visible; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon1.png" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Web Design</a></h4>
+                                <p>
+                                    Creating visually stunning and user-friendly website designs tailored to your brand.
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+                       
+<!-- Single Item -->
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp" data-wow-delay="300ms"
+                                style="visibility: visible; animation-delay: 300ms; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon4.png" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Mobile App Development</a></h4>
+                                <p>
+                                    Crafting user-friendly mobile apps for Android and iOS to boost your customer reach.
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+
+
+                        <!-- Single Item -->
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp" data-wow-delay="200ms"
+                                style="visibility: visible; animation-delay: 200ms; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon3.png" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Product Management</a></h4>
+                                <p>
+                                    Guiding your product from idea to launch ensuring market success and user
+                                    satisfaction.
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>  
+                        <!-- Single Item -->
+
+
+ <!-- Single Item -->
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp" data-wow-delay="100ms"
+                                style="visibility: visible; animation-delay: 100ms; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon2.png" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Web Development</a></h4>
+                                <p>
+                                    Developing responsive and efficient websites using the latest technologies and best practices to ensure optimal performance, seamless user experience.
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+                        
+
+
+
+
+                         <!-- Single Item -->
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp" data-wow-delay="300ms"
+                                style="visibility: visible; animation-delay: 300ms; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon5.PNG" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Blockchain Development</a></h4>
+                                <p>
+                                   
+                                    We build secure, transparent, and scalable blockchain solutions tailored to your business needs — from smart contracts to decentralized apps (dApps).
+
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Single Item --> 
+                        
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="request-call-back-area bg-dark text-light default-padding">
+            <div class="container">
+                <div class="row align-center">
+                    <div class="col-lg-6">
+                        <h2 class="title split-text">
+                            <div class="line" style="display: block; text-align: start; position: relative;">
+                                <div style="position: relative; display: inline-block;">Let’s</div>
+                                <div style="position: relative; display: inline-block;">Build</div>
+                                <div style="position: relative; display: inline-block;">Something</div>
+                                <div style="position: relative; display: inline-block;">Great</div>
+                                <div style="position: relative; display: inline-block;">Together</div>
+                            </div>
+                        </h2>
+                        
+                    </div>
+                    <div class="col-lg-6 text-end">
+                        <div class="achivement-counter text-light">
+                            <ul>
+                                <li>
+                                    <div class="fun-fact">
+                                        <div class="counter">
+                                            <div class="timer" data-to="20" data-speed="2000">20</div>
+                                            <div class="operator">+</div>
+                                        </div>
+                                        <span class="medium">Projects <br> successfully delivered</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fun-fact">
+                                        <div class="counter">
+                                            <div class="timer" data-to="18" data-speed="2000">10</div>
+                                            <div class="operator">+</div>
+                                        </div>
+                                        <span class="medium">Happy Clients <br> around the globe</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+        <div class="mission-vision-style-one-area bg-cover bg-gray overflow-hidden default-padding"
+            style="background-image: url(./asset/img/22.png);">
+
+            <div class="shape-top-left">
+                <img src="./asset/img/47.png" alt="Shape">
+            </div>
+
+            <div class="container">
+                <div class="row align-center">
+
+                    <div class="col-lg-6">
+
+                        <div class="nav nav-tabs mission-tab-navs" id="nav-tab" role="tablist">
+                            <button class="nav-link active" id="nav-id-1" data-bs-toggle="tab" data-bs-target="#tab1"
+                                type="button" role="tab" aria-controls="tab1" aria-selected="true">
+                                Our Mission
+                            </button>
+                            <button class="nav-link" id="nav-id-2" data-bs-toggle="tab" data-bs-target="#tab2"
+                                type="button" role="tab" aria-controls="tab2" aria-selected="false">
+                                Our Vision
+                            </button>
+                        </div>
+
+                        <div class="tab-content mission-tab-content" id="nav-tabContent">
+                            <!-- Mission Tab -->
+                            <div class="tab-pane fade active show" id="tab1" role="tabpanel" aria-labelledby="nav-id-1">
+                                <h2 class="title split-text" style="">
+                                    <div class="line" style="display: block; text-align: start; position: relative;">
+                                        <div style="position: relative; display: inline-block;">
+                                            Driving
+                                        </div>
+                                        <div style="position: relative; display: inline-block;">
+                                            innovation
+                                        </div>
+                                        <div style="position: relative; display: inline-block;">
+                                            through
+                                        </div>
+                                        <div style="position: relative; display: inline-block;">
+                                            cutting-edge
+                                        </div>
+                                        <div style="position: relative; display: inline-block;">
+                                            technology
+                                        </div>
+                                        <div style="position: relative; display: inline-block;">
+                                            solutions
+                                        </div>
+                                    </div>
+                                </h2>
+                                <div class="wow fadeInUp" data-wow-delay="100ms"
+                                    style="visibility: visible; animation-delay: 100ms; animation-name: fadeInUp;">
+                                    <p>
+                                        Our mission is to empower businesses with innovative IT solutions that enhance
+                                        productivity, security, and customer engagement. We are committed to delivering
+                                        scalable, reliable, and customized technology services that meet the evolving
+                                        needs of our clients.
+                                    </p>
+                                    <!-- Progress Bar Start -->
+                                    <div class="progress-style-one">
+                                        <div class="progress-box">
+                                            <h5>Innovation & Development</h5>
+                                            <div class="progress" style="opacity: 1; left: 0px;">
+                                                <div class="progress-bar" role="progressbar" data-width="90"
+                                                    style="width: 90%;">
+                                                    <span>90%</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="progress-box">
+                                            <h5>Customer Satisfaction</h5>
+                                            <div class="progress" style="opacity: 1; left: 0px;">
+                                                <div class="progress-bar" role="progressbar" data-width="95"
+                                                    style="width: 95%;">
+                                                    <span>95%</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- End Progressbar -->
+                                </div>
+                            </div>
+                            <!-- End Mission Tab -->
+
+                            <!-- Vision Tab -->
+                            <div class="tab-pane fade" id="tab2" role="tabpanel" aria-labelledby="nav-id-2">
+                                <h2 class="title">Transforming the Future of Technology</h2>
+                                <p>
+                                    We envision a future where technology seamlessly integrates with every aspect of
+                                    life and business, enabling smarter decisions, sustainable growth, and enhanced
+                                    human experiences worldwide.
+                                </p>
+                                <ul>
+                                    <li>Global technology leadership</li>
+                                    <li>Innovative product ecosystems</li>
+                                    <li>Empowering businesses with AI and IoT</li>
+                                </ul>
+                            </div>
+                            <!-- End Vision Tab -->
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 pl-100 pl-md-15 pl-xs-15 mt-md-50 mt-xs-40">
+                        <div class="thumb-style-two">
+                            <img class="wow fadeInUp" src="./asset/img/7.jpg" alt="Innovative Tech Image"
+                                style="visibility: visible; animation-name: fadeInUp;">
+                            <div class="card-style-one wow fadeInDown" data-wow-delay="100ms"
+                                style="visibility: visible; animation-delay: 100ms; animation-name: fadeInDown;">
+                                <div class="icon">
+                                    <img src="./asset/img/16.png" alt="Innovation Icon">
+                                </div>
+                                <h4>Innovative IT Solutions for the Modern Workplace</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+     
+
+          <!-- Footer -->
+          <footer class="bg-dark text-light bg-cover" style="background-image: url(./asset/img/banner-8.jpg);">
+            <div class="footer-shape">
+                <div class="item">
+                    <img src="./asset/img/7(1).png" alt="Shape">
+                </div>
+                <div class="item">
+                    <img src="./asset/img/9.png" alt="Shape">
+                </div>
+            </div>
+            <div class="container">
+                <div class="f-items relative pt-70 pb-120 pt-xs-0 pb-xs-50">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 footer-item pr-50 pr-xs-15">
+                            <div class="f-item about">
+                                <h2><span style=" color:var(--color-primary);">MetaNest</span> Studio</h2>
+                                <!-- <img class="logo" src="./asset/img/logo-light-solid.png" alt="Logo"> -->
+                                <p>
+                                    We are committed to delivering exceptional quality and innovative solutions that
+                                    exceed your expectations. Your satisfaction is our priority.
+                                </p>
+                                <div class="opening-hours">
+                                    <h5>Opening Hours</h5>
+                                    <ul>
+                                        <li>
+                                            <div class="working-day">Monday – Sunday:</div>
+                                            <div class="marker"></div>
+                                            <div class="working-hour">8am - 10pm</div>
+                                        </li>
+                                        <li>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 footer-item">
+                            <div class="f-item link">
+                                <h4 class="widget-title">Main Menu</h4>
+                                <ul>
+                                    <li>
+                                        <a href="/">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="./about.html">About</a>
+                                    </li>
+                                    <li>
+                                        <a href="./service.html">Services</a>
+                                    </li>
+                                    <li>
+                                        <a href="./portfolio.html">Portfolio</a>
+                                    </li>
+                                    <li>
+                                        <a href="./contact.html">Contact</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 footer-item">
+                            <div class="f-item link">
+                                <h4 class="widget-title">Our Services</h4>
+                                <ul>
+                                    <li><a href="#">UI-UX Design</a></li>
+                                    <li><a href="#">CMS Development</a></li>
+                                    <li><a href="#">Mobile App Development</a></li>
+                                    <li><a href="#">Internet of Things (IOT)</a></li>
+                                    <li><a href="#">BlockChain Development</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 footer-item">
+                            <h4 class="widget-title">Follow Us</h4>
+                            <p>
+                                Stay connected with us on social media for the latest updates, insights, and
+                                behind-the-scenes moments.
+                            </p>
+                            <ul class="footer-social">
+
+
+                                <li>
+                                    <a href="https://www.upwork.com/freelancers/~01c87fe42aa725bd86?mp_source=share
+Lovish4:01 pm">
+                                        <i class="fab fa-upwork"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.freelancer.com/u/lovishverma111">
+                                        <img src="./asset/img/icon.svg" alt="Icon" width="22" height="22">
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.linkedin.com/in/lovish-verma-dev/">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://github.com/lovishverma147">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.fiverr.com/s/NNL3KWV" target="_blank">
+                                        <img src="./asset/img/fiverr.svg" alt="Icon" width="18" height="18"
+                                            style="margin-bottom: 5px;">
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </footer>
+
+        <script src="./asset/js/jquery-3.7.1.min.js"></script>
+        <script src="./asset/js/bootstrap.bundle.min.js"></script>
+        <script src="./asset/js/jquery.appear.js"></script>
+        <script src="./asset/js/jquery.easing.min.js"></script>
+        <script src="./asset/js/jquery.magnific-popup.min.js"></script>
+        <script src="./asset/js/swiper-bundle.min.js"></script>
+        <script src="./asset/js/wow.min.js"></script>
+        <script src="./asset/js/progress-bar.min.js"></script>
+        <script src="./asset/js/circle-progress.js"></script>
+        <script src="./asset/js/isotope.pkgd.min.js"></script>
+        <script src="./asset/js/imagesloaded.pkgd.min.js"></script>
+        <script src="./asset/js/count-to.js"></script>
+        <script src="./asset/js/YTPlayer.min.js"></script>
+        <script src="./asset/js/validnavs.js"></script>
+        <script src="./asset/js/gsap.js"></script>
+        <script src="./asset/js/ScrollTrigger.min.js"></script>
+        <script src="./asset/js/SplitText.min.js"></script>
+        <script src="./asset/js/main.js"></script>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+     const servicesDropdown = document.querySelector("#servicesDropdown");
+     const dropdownToggle = servicesDropdown.querySelector(".dropdown-toggle");
+ 
+     dropdownToggle.addEventListener("click", function (e) {
+         if (window.innerWidth <= 991) { // Mobile only
+             e.preventDefault();
+             servicesDropdown.classList.toggle("active"); // Toggle open/close
+         }
+     });
+ 
+     // Close dropdown if clicked outside in mobile
+     document.addEventListener("click", function (e) {
+         if (window.innerWidth <= 991 && !servicesDropdown.contains(e.target)) {
+             servicesDropdown.classList.remove("active");
+         }
+     });
+ });
+         </script>
+    </div>
+</body>
+
+</html>

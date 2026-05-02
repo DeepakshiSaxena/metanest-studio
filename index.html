@@ -1,0 +1,3127 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="">
+    <title>MetaNest Studio</title>
+    <link rel="shortcut icon" href="./asset/img/favicon.png" type="image/x-icon">
+
+
+    <link href="./asset/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./asset/css/font-awesome.min.css" rel="stylesheet">
+    <link href="./asset/css/themify-icons.css" rel="stylesheet">
+    <link href="./asset/css/elegant-icons.css" rel="stylesheet">
+    <link href="./asset/css/flaticon-set.css" rel="stylesheet">
+    <link href="./asset/css/magnific-popup.css" rel="stylesheet">
+    <link href="./asset/css/swiper-bundle.min.css" rel="stylesheet">
+    <link href="./asset/css/animate.css" rel="stylesheet">
+    <link href="./asset/css/validnavs.css" rel="stylesheet">
+    <link href="./asset/css/helper.css" rel="stylesheet">
+    <link href="./asset/css/unit-test.css" rel="stylesheet">
+    <link href="./asset/css/style.css" rel="stylesheet">
+    <link href="./style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+
+    :root {
+            --primary-color: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #3b82f6;
+            --secondary-color: #10b981;
+            --secondary-dark: #059669;
+            --accent-color: #f59e0b;
+            --dark-bg: #0f172a;
+            --dark-secondary: #1e293b;
+            --light-bg: #f8fafc;
+            --light-secondary: #f1f5f9;
+            --text-primary: #0f172a;
+            --text-secondary: #64748b;
+            --text-light: #94a3b8;
+            --white: #ffffff;
+            --gradient-primary: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            --gradient-secondary: linear-gradient(135deg, var(--secondary-color), var(--secondary-dark));
+            --shadow-light: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-medium: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-heavy: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        /* .contact-button {
+            background: var(--gradient-primary);
+            color: var(--white);
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: none;
+            box-shadow: var(--shadow-light);
+        }
+
+        .contact-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        @media (min-width: 992px) {
+            .contact-button {
+                display: inline-block;
+            }
+        }
+
+        .contact-button a {
+            color: var(--white);
+            text-decoration: none;
+            display: block;
+        } */
+
+        .navbar {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+}
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            overflow-x: hidden;
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            background: var(--white) !important;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand h2 {
+            color: var(--text-primary) !important;
+            font-weight: 700;
+            margin-left: -63px;
+        }
+
+        .navbar-brand span {
+            color: var(--primary-color) !important;
+        }
+
+    .navbar-nav > li > .nav-link {
+      color: var(--text-primary) !important;
+      /* font-weight: 600 !important; */
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+       transition: color 0.3s ease;
+      }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--primary-color) !important;
+        }
+
+        .custom-dropdown {
+  position: relative;
+  list-style: none;
+}
+
+.dropdown-toggle {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 15px;
+  display: inline-block;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 2;
+  position: relative;
+}
+
+/* Dropdown content starts hidden */
+.dropdown-content {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  background-color: #fff;
+  padding: 15px 20px;
+  width: 600px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+  border-radius: 5px;
+  display: none; /* fully hidden by default */
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 30px;
+  transition: all 0.3s ease;
+}
+
+/* Show dropdown only when .active class added */
+.custom-dropdown:hover .dropdown-content {
+  display: grid;
+}
+
+
+/* Dropdown links */
+.dropdown-content a {
+  display: block;
+  white-space: nowrap;
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 10px;
+  transition: color 0.3s ease;
+  position: relative;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Arrow before each link */
+.dropdown-content a::before {
+  content: '›';
+  margin-right: 6px;
+  color: #111;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+/* Hover effects */
+.dropdown-content a:hover,
+.dropdown-content a:focus,
+.dropdown-content a:active {
+  color: #007bff;
+}
+
+.dropdown-content a:hover::before,
+.dropdown-content a:focus::before,
+.dropdown-content a:active::before {
+  color: #007bff;
+}
+
+.project-slider-section {
+    padding: 60px 20px;
+    background: #f9f9f9;
+}
+
+.slider-container {
+    position: relative;
+    overflow: hidden;
+    max-width: 100%;
+    margin: auto;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.project-card {
+  position: relative;
+  border-radius: 15px;      /* Apply roundness */
+  overflow: hidden;         /* ✅ Clip all children inside */
+  height: 380px;
+  flex: 0 0 calc(33.333% - 14px);
+  transition: all 0.4s ease;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+
+.project-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.6s ease;
+  border-radius: 0px; /* ✅ Keep it flat because .project-card is clipping */
+}
+
+
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    color: #fff;
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transform: translateY(100%);
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .overlay {
+    transform: translateY(0);
+}
+
+.overlay h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.overlay p {
+    font-size: 14px;
+    line-height: 1.4;
+}
+.overlay-hover,
+.overlay-default {
+  position: absolute;
+  inset: 0;                 /* shorthand for top: 0; right: 0; bottom: 0; left: 0 */
+  border-radius: 0;         /* ✅ Prevent extra rounding */
+  z-index: 2;
+}
+.overlay-default {
+  position: absolute;
+  bottom: 0; /* ✅ stick to bottom instead of top */
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent);
+  color: white;
+  padding: 25px 25px 30px;
+  transition: opacity 0.4s ease;
+  z-index: 2;
+}
+
+.project-card .overlay-default h3 {
+  color: white;
+}
+
+
+.overlay-hover {
+  align-items: flex-end; /* already done — good */
+  justify-content: flex-start; /* optional, ensures left-aligned */
+}
+
+.content-wrapper {
+  padding: 25px 25px 30px;
+  text-align: left;
+}
+
+.arrow-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #ea8716;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 5;
+    transition: background-color 0.3s ease;
+}
+
+.arrow-btn:hover {
+    background-color: #d76d00;
+}
+
+.arrow-btn.left {
+    left: 10px;
+}
+
+.arrow-btn.right {
+    right: 10px;
+}
+
+/* Mobile Responsive Improvements */
+@media (max-width: 768px) {
+    .project-card {
+        flex: 0 0 240px;
+        height: 320px;
+    }
+    
+    /* Navbar mobile improvements */
+    .navbar-brand h2 {
+        font-size: 18px !important;
+    }
+    
+    .navbar-toggle {
+        display: block;
+        background: none;
+        border: none;
+        font-size: 18px;
+        color: var(--text-primary);
+        padding: 8px;
+    }
+    
+    .navbar-collapse {
+        background: var(--white);
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        border-radius: 8px;
+        margin-top: 10px;
+        padding: 15px;
+    }
+    
+    .navbar-nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .navbar-nav li {
+        width: 100%;
+    }
+    
+    .navbar-nav .nav-link {
+        padding: 12px 15px !important;
+        border-radius: 6px;
+        transition: background-color 0.3s ease;
+    }
+    
+    .navbar-nav .nav-link:hover {
+        background-color: var(--light-bg);
+    }
+    
+    .custom-dropdown .dropdown-content {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        background: var(--light-bg);
+        margin-top: 10px;
+        border-radius: 6px;
+        display: none;
+        grid-template-columns: 1fr;
+        gap: 5px;
+        padding: 10px;
+    }
+    
+   
+    
+    .dropdown-content a {
+        padding: 8px 12px;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+    
+    .dropdown-content a:hover {
+        background-color: var(--white);
+    }
+    
+    /* Hero section mobile */
+    .banner-area .content h2 {
+        font-size: 28px !important;
+        line-height: 1.3;
+    }
+    
+    .banner-area .content h4 {
+        font-size: 16px !important;
+    }
+    
+    .banner-area .content .button {
+        margin-top: 25px;
+    }
+    
+    .btn {
+        padding: 12px 24px;
+        font-size: 14px;
+    }
+    
+    /* About section mobile */
+    .about-style-one .title {
+        font-size: 28px !important;
+        line-height: 1.3;
+    }
+    
+    .about-style-one .sub-title {
+        font-size: 14px;
+    }
+    
+    .about-card {
+        padding: 20px;
+        margin-top: 30px;
+    }
+    
+    .about-card .fun-fact .timer {
+        font-size: 32px;
+    }
+    
+    /* Services section mobile */
+    .services-style-one-item {
+        padding: 30px 20px;
+        margin-bottom: 20px;
+    }
+    
+    .services-style-one-item h4 {
+        font-size: 20px;
+    }
+    
+    .services-style-one-item p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    
+    /* Team section mobile */
+    .team-style-one {
+        margin-bottom: 30px;
+    }
+    
+    .team-style-one .thumb img {
+        height: 280px;
+        object-fit: cover;
+    }
+    
+    /* Footer mobile */
+    .footer-item {
+        margin-bottom: 40px;
+        padding-right: 15px !important;
+    }
+    
+    .footer-social {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+    
+    .footer-social li a {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+    
+    /* Container padding mobile */
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    /* Section padding mobile */
+    .default-padding {
+        padding: 60px 0;
+    }
+    
+    .default-padding-top {
+        padding-top: 60px;
+    }
+    
+    /* Typography mobile */
+    .title {
+        font-size: 28px !important;
+        line-height: 1.3 !important;
+    }
+    
+    .sub-title {
+        font-size: 14px !important;
+    }
+    
+    p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 768px) {
+  .navbar-brand h2 {
+    font-size: 20px !important;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+    
+
+
+  .navbar-brand h2 {
+    font-size: 23px !important;
+    text-align: center;
+    margin: 0 auto;
+  }
+    
+    .banner-area .content h2 {
+        font-size: 24px !important;
+    }
+    
+    .title {
+        font-size: 24px !important;
+    }
+    
+    .project-card {
+        height: 280px;
+    }
+    
+    .services-style-one-item {
+        padding: 25px 15px;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+    
+    .default-padding {
+        padding: 40px 0;
+    }
+    
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+}
+
+/* Container Styles */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.container-fluid {
+  width: 100%;
+  padding: 0 15px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.col-lg-8 {
+  flex: 0 0 66.666667%;
+  max-width: 66.666667%;
+  padding: 0 15px;
+}
+
+.offset-lg-2 {
+  margin-left: 16.666667%;
+}
+
+/* Main Section Styles */
+.team-style-onea-rea {
+  position: relative;
+  background-color: #f8f9fa;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.default-padding-top {
+  padding-top: 80px;
+}
+
+.pb-70 {
+  padding-bottom: 70px;
+}
+
+.bg-gray {
+  background-color: #f8f9fa;
+}
+
+.bg-cover {
+  background-size: cover;
+}
+
+/* Header Styles */
+.site-heading {
+  margin-bottom: 60px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.sub-title {
+  color: #28a745;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.split-text .line {
+  display: block;
+  text-align: center;
+  position: relative;
+}
+
+.split-text .word {
+  position: relative;
+  display: inline-block;
+  margin-right: 15px;
+  transform: translateY(0);
+  transition: transform 0.3s ease;
+}
+
+.devider {
+  width: 60px;
+  height: 4px;
+  background-color: #28a745;
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* Slider Styles */
+.project-slider-section {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.slider-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  gap: 20px;
+  padding: 0 10px;
+}
+
+.project-card {
+  flex: 0 0 calc(33.333% - 14px);
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden; /* ✅ Mandatory to clip children inside curves */
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.4s ease;
+  height: 380px;
+}
+
+/* ✅ Ensures image follows the rounded shape of the parent */
+.project-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.6s ease;
+  border-radius: inherit; /* ✅ Important to inherit curve */
+}
+
+/* ✅ Hover animation remains same */
+.project-card:hover img {
+  transform: scale(1.08);
+}
+
+/* ✅ Overlay respects border radius */
+.overlay-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.7));
+  color: white;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+  display: flex;
+  align-items: flex-end;
+  border-radius: inherit;
+  pointer-events: auto;
+  z-index: 10;
+}
+
+/* ✅ Ensure overlay fades in correctly */
+.project-card:hover .overlay-default {
+  opacity: 0;
+}
+
+.project-card:hover .overlay-hover {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+.content-wrapper {
+  padding: 30px 25px;
+  width: 100%;
+  position: relative;
+}
+
+.overlay-hover h3 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.overlay-hover p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #e8e8e8;
+  margin-bottom: 25px;
+  max-width: 85%;
+}
+
+/* Modern Circular Portfolio Button */
+.portfolio-btn {
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2);
+    z-index: 20; /* 🔥 Raise above overlays */
+  pointer-events: auto; /* 🔥 Ensure it's clickable */
+}
+
+.portfolio-btn:hover {
+  background: #fff;
+  transform: scale(1.1) rotate(45deg);
+  box-shadow: 0 12px 30px rgba(255, 255, 255, 0.3);
+  color: #333;
+  text-decoration: none;
+}
+
+.portfolio-btn i {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-btn:hover i {
+  transform: rotate(-45deg);
+}
+
+/* Arrow Buttons */
+.arrow-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.95);
+  border: none;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  color: #333;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.slider-container:hover .arrow-btn {
+  opacity: 1;
+  visibility: visible;
+}
+
+.arrow-btn:hover {
+  background: #fff;
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.arrow-btn.left {
+  left: 20px;
+}
+
+.arrow-btn.right {
+  right: 20px;
+}
+
+.contact-button {
+  background-color: #007bff;
+  margin-right: -70px;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: none;
+}
+
+.contact-button:hover {
+  background-color: #0056b3;
+}
+
+@media (min-width: 992px) {
+  .contact-button {
+    display: inline-block;
+  }
+}
+
+.contact-button a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+/* Dropdown Styles */
+.custom-dropdown {
+  position: relative;
+  list-style: none;
+}
+
+.dropdown-toggle {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 15px;
+  display: inline-block;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 2;
+  position: relative;
+}
+
+/* Dropdown Arrow */
+.custom-dropdown .dropdown-arrow {
+  margin-left: 6px;
+  font-size: 0.95em;
+  transition: transform 0.3s ease;
+}
+
+.custom-dropdown:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.dropdown-content {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  background-color: #fff;
+  padding: 15px 20px;
+  width: 600px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+  border-radius: 5px;
+  display: none;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 30px;
+  transition: all 0.3s ease;
+}
+
+/* Show dropdown on hover */
+.custom-dropdown:hover .dropdown-content {
+  display: grid;
+}
+
+.dropdown-content a {
+  display: block;
+  white-space: nowrap;
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 10px;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.dropdown-content a::before {
+  content: "›";
+  margin-right: 6px;
+  color: #111;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.dropdown-content a:hover,
+.dropdown-content a:focus,
+.dropdown-content a:active {
+  color: #007bff;
+}
+
+.dropdown-content a:hover::before,
+.dropdown-content a:focus::before,
+.dropdown-content a:active::before {
+  color: #007bff;
+}
+
+/* Mobile styles */
+@media (max-width: 991px) {
+    .dropdown-content {
+        background-color: #f2f7fc; /* matches screenshot container color */
+        padding: 10px 15px;
+        border-radius: 6px;
+    }
+
+    .dropdown-content a {
+        font-size: 13px;
+        font-weight: 600;
+        padding: 10px 0;
+        color: #000;
+        background: none; /* remove per-link background */
+    }
+
+    .dropdown-content a::before {
+        content: '›';
+    }
+}
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .project-card {
+    flex: 0 0 calc(50% - 10px);
+    height: 320px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .col-lg-8 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .offset-lg-2 {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .arrow-btn {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+
+  .arrow-btn.left {
+    left: 10px;
+  }
+
+  .arrow-btn.right {
+    right: 10px;
+  }
+
+  .project-card {
+    flex: 0 0 calc(100% - 20px);
+    height: 300px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .default-padding-top {
+    padding-top: 40px;
+  }
+
+  .pb-70 {
+    padding-bottom: 40px;
+  }
+
+  .overlay-hover h3 {
+    font-size: 24px;
+  }
+
+  .overlay-hover p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .portfolio-btn {
+    width: 45px;
+    height: 45px;
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .portfolio-btn i {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slider-track {
+    gap: 10px;
+    padding: 0 5px;
+  }
+
+  .overlay-default {
+    padding: 20px 15px 15px;
+  }
+
+  .overlay-default h3 {
+    font-size: 22px;
+  }
+
+  .content-wrapper {
+    padding: 20px 15px;
+  }
+
+  .overlay-hover h3 {
+    font-size: 22px;
+  }
+
+  .overlay-hover p {
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+
+  .portfolio-btn {
+    width: 40px;
+    height: 40px;
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .portfolio-btn i {
+    font-size: 12px;
+  }
+}
+  @media (max-width: 768px) {
+    .navbar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .navbar-toggle {
+      display: block;
+    }
+
+    .collapse {
+      flex-direction: column;
+      display: none;
+      width: 100%;
+    }
+
+    .collapse.show {
+      display: flex;
+    }
+
+    .nav.navbar-nav {
+      flex-direction: column;
+      gap: 0;
+      width: 100%;
+    }
+
+    .nav.navbar-nav li a {
+      padding: 1rem;
+      width: 100%;
+    }
+
+    .contact-button {
+      margin-top: 1rem;
+      align-self: flex-start;
+    }
+
+    .custom-dropdown .dropdown-content {
+      position: static;
+      box-shadow: none;
+    }
+  }
+/* Ensure row treats children equally */
+.home-blog-area .row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Make each column stretch fully */
+.home-blog-area .col-xl-4,
+.home-blog-area .col-md-6 {
+  display: flex;
+}
+
+/* Make the blog card fill the full height */
+.home-blog-area .single-blog {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+          /* Footer */
+        /* footer {
+            background: var(--dark-bg) !important;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-primary);
+            opacity: 0.03;
+        }
+
+        footer h2 span {
+            color: var(--primary-light) !important;
+        }
+
+        footer .widget-title {
+            color: var(--white) !important;
+            font-weight: 700;
+        }
+
+        footer a {
+            color: var(--text-light) !important;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--primary-light) !important;
+        }
+
+        .footer-social li a {
+            background: rgba(255, 255, 255, 0.1) !important;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .footer-social li a:hover {
+            background: var(--gradient-primary) !important;
+            border-color: var(--primary-color);
+            transform: translateY(-3px);
+        } */
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            .portfolio-card {
+                height: 350px;
+            }
+
+            .section-header {
+                margin-bottom: 3rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .breadcrumb {
+                padding: 0.5rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--dark-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 4px solid rgba(37, 99, 235, 0.2);
+            border-top: 4px solid var(--primary-color);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Scroll to top button */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            border: none;
+            border-radius: 50%;
+            color: var(--white);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-heavy);
+        }
+
+@media (max-width: 768px) {
+  .custom-dropdown .dropdown-content {
+    display: none;
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    background: var(--light-bg);
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+
+
+  .dropdown-toggle {
+    width: 100%;
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dropdown-content {
+    position: relative;
+    box-shadow: none;
+    background-color: transparent;
+  }
+
+  .dropdown-content a {
+    color: #000;
+    padding-left: 30px;
+  }
+}
+/* Hide on mobile by default */
+/* Hide on desktop */
+.mobile-only {
+  display: block;
+}
+
+/* Center the button */
+.sidebar-button-wrapper {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Style the sidebar button */
+.sidebar-contact-btn {
+  display: inline-block;
+  background-color: var(--color-primary); /* Replace with your brand color */
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.sidebar-contact-btn:hover {
+  background-color: #0056b3; /* Darker shade for hover */
+}
+
+/* Hide in desktop */
+@media (min-width: 992px) {
+  .mobile-only {
+    display: none;
+  }
+}
+
+/* Show dropdown only when .active class added */
+.custom-dropdown.active .dropdown-content {
+    display: grid; /* or block for mobile */
+}
+@media (max-width: 991px) {
+    .custom-dropdown.active .dropdown-content {
+        display: block;
+    }
+}
+
+/* Desktop hover behavior */
+@media (min-width: 992px) {
+    .custom-dropdown:hover .dropdown-content {
+        display: grid; /* two-column layout */
+    }
+}
+
+
+
+    </style>
+
+</head>
+
+
+<body cz-shortcut-listen="true">
+    <div class="wrapper">
+
+        <div id="preloader" style="display: none;">
+            <div class="tranzi-loader-inner">
+                <div class="tranzi-loader">
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                </div>
+            </div>
+        </div>
+
+
+       <header>
+
+            <nav class="navbar mobile-sidenav navbar-sticky navbar-default validnavs navbar-fixed dark on menu-center no-full sticked"
+                style="position: fixed; top: 0; left: 0; width: 100%; z-index: 999; background-color: #fff;">
+                <div class="container d-flex justify-content-between align-items-center">
+
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                            <i class="fa fa-bars"></i>
+                        </button>
+                        <a class="navbar-brand" href="/">
+                            <h2 class="mb-0" style="font-size: 24px;"><span
+                                    style=" color:var(--color-primary);">METANEST</span> STUDIO</h2>
+                            <!-- <img src="./asset/img/logo.png" class="logo" alt="Logo"> -->
+                        </a>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbar-menu">
+
+                        <div class="collapse-header">
+                            <!-- <img src="./asset/img/logo.png" alt="Logo"> -->
+                            <button type="button" class="navbar-toggle" data-toggle="collapse"
+                                data-target="#navbar-menu">
+                                <i class="bi bi-x"></i>
+
+                            </button>
+                        </div>
+
+
+                        <ul class="nav navbar-nav navbar-center" data-in="fadeInDown" data-out="fadeOutUp">
+
+                            <li class="">
+                                <a href="/" class="nav-link">Home</a>
+                            </li>
+
+                            <li class="">
+                                <a href="./about.html" class="nav-link">About</a>
+                            </li>
+
+                            <li class="custom-dropdown" id="servicesDropdown">
+                                <a href="#" class="dropdown-toggle nav-link">
+                                Services <i class="fas fa-chevron-down dropdown-arrow"></i>
+                                </a>
+
+                                <div class="dropdown-content">
+                                  <a href="./service.html">Mobile App Development</a>
+                                  <a href="./service.html">iOS App Development</a>
+                                  <a href="./service.html">CMS Development</a>
+                                  <a href="./service.html">Internet of Things (IoT)</a>
+                                  <a href="./service.html">Block Chain App Development</a>
+                                  <a href="./service.html">UI-UX Design</a>
+                                  <a href="./service.html">Web Development</a>
+                                  <a href="./service.html">AR VR App Development</a>
+                                  <a href="./service.html">Android App Development</a>
+                                </div>
+                              </li>
+
+                            <li class="">
+                                <a href="./portfolio.html" class="nav-link">
+                                    Portfolio</a>
+                            </li>
+                            <li class="">
+                                <a href="./blog.html" class="nav-link">
+                                    Blog</a>
+                            </li>
+                            <li><a href="./contact.html" class="nav-link">contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- DESKTOP ONLY Get in Touch -->
+<button class="contact-button desktop-only">
+    <a href="./contact.html">Get in Touch</a>
+</button>
+
+
+
+<!-- ✅ Add this immediately after the Contact link -->
+<!-- Mobile "Get in Touch" Button -->
+<!-- <li class="mobile-only sidebar-button-wrapper">
+  <a href="./contact.html" class="sidebar-contact-btn">Get in Touch</a>
+</li> -->
+
+
+                </div>
+                <div class="overlay-screen"></div>
+            </nav>
+        </header>
+
+        <!-- <i class="fas fa-chevron-down dropdown-arrow"></i> -->
+
+        <div class="banner-area banner-style-one shadow zoom-effect overflow-hidden text-light">
+            <!-- Slider main container -->
+            <div
+                class="banner-fade swiper-fade swiper-initialized swiper-horizontal swiper-pointer-events swiper-backface-hidden">
+                <!-- Additional required wrapper -->
+
+                <div class="swiper-wrapper" id="swiper-wrapper-a5145937eeb4ea97" aria-live="off"
+                    style="transition-duration: 0ms;">
+                    <!-- Single Item -->
+                    <div class="swiper-slide banner-style-one swiper-slide-prev swiper-slide-duplicate-next"
+                        data-swiper-slide-index="0"
+                        style="width: 1521px; opacity: 0; transform: translate3d(-1521px, 0px, 0px); transition-duration: 0ms;"
+                        role="group" aria-label="1 / 2">
+                        <div class="banner-thumb bg-cover shadow theme"
+                            style="background: url(./asset/img/banner2.jpg);"></div>
+                        <div class="container">
+                            <div class="row align-center">
+                                <div class="col-xl-8 offset-xl-4">
+                                    <div class="content">
+                                        <h4 class="mt-5">Design & Development</h4>
+                                        <h2>Turning Vision into Scalable Digital Products</h2>
+                                        <div class="button mt-40">
+                                            <a class="btn btn-theme btn-md radius animation"
+                                                href="./about.html">Discover More</a>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Shape -->
+                        <div class="banner-shape-bg">
+                            <img src="./asset/img/1.png" alt="Shape">
+                        </div>
+                        <!-- End Shape -->
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="swiper-slide banner-style-one swiper-slide-visible swiper-slide-active"
+                        data-swiper-slide-index="1"
+                        style="width: 1521px; opacity: 1; transform: translate3d(-3042px, 0px, 0px); transition-duration: 0ms;"
+                        role="group" aria-label="2 / 2">
+                        <div class="banner-thumb bg-cover shadow theme"
+                            style="background: url(./asset/img/banner1.jpg);"></div>
+                        <div class="container">
+                            <div class="row align-center">
+                                <div class="col-xl-8 offset-xl-4">
+                                    <div class="content">
+                                        <h4>Digital Innovation</h4>
+                                        <h2>Digital Products That Drive Growth</h2>
+                                        <div class="button mt-40">
+                                            <a class="btn btn-theme btn-md radius animation"
+                                                href="./about.html">Discover More</a>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Shape -->
+                        <div class="banner-shape-bg">
+                            <img src="./asset/img/1.png" alt="Shape">
+                        </div>
+                        <!-- End Shape -->
+                    </div>
+                    <!-- End Single Item -->
+                    <div class="swiper-slide banner-style-one swiper-slide-duplicate swiper-slide-next swiper-slide-duplicate-prev"
+                        data-swiper-slide-index="0"
+                        style="width: 1521px; opacity: 0; transform: translate3d(-4563px, 0px, 0px); transition-duration: 0ms;"
+                        role="group" aria-label="1 / 2">
+                        <div class="banner-thumb bg-cover shadow theme"
+                            style="background: url(./asset/img/banner/1.jpg);"></div>
+                        <div class="container">
+                            <div class="row align-center">
+                                <div class="col-xl-8 offset-xl-4">
+                                    <div class="content">
+                                        <h4>Creative Tech Solutions</h4>
+                                        <h2>Design. Develop. Deliver.</h2>
+                                        <div class="button mt-40">
+                                            <a class="btn btn-theme btn-md radius animation"
+                                                href="./about.html">Discover More</a>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Shape -->
+                        <div class="banner-shape-bg">
+                            <img src="./asset/img/1.png" alt="Shape">
+                        </div>
+                        <!-- End Shape -->
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="swiper-button-prev" tabindex="0" role="button" aria-label="Previous slide"
+                    aria-controls="swiper-wrapper-a5145937eeb4ea97">
+                    <i class="bi bi-arrow-left"></i>
+
+                </div>
+                <div class="swiper-button-next" tabindex="0" role="button" aria-label="Next slide"
+                    aria-controls="swiper-wrapper-a5145937eeb4ea97">
+                    <i class="bi bi-arrow-right"></i>
+                </div>
+
+                <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
+            </div>
+
+        </div>
+
+
+        <div class="about-style-one-area default-padding">
+            <div class="shape-animated-left">
+                <img src="./asset/img/3.png" alt="Image Not Found">
+                <img src="./asset/img/4.png" alt="Image Not Found">
+            </div>
+            <div class="container">
+                <div class="row align-center">
+                    <div class="about-style-one col-xl-5 col-lg-6">
+                        <div class="about-thumb">
+                            <img class="wow fadeInRight" src="./asset/img/3.jpg" alt="Image Not Found"
+                                style="visibility: visible; animation-name: fadeInRight;">
+                            <div class="about-card wow fadeInUp" data-wow-delay="500ms"
+                                style="visibility: visible; animation-delay: 500ms; animation-name: fadeInUp;">
+                                <ul>
+                                    <li>
+                                        <div class="fun-fact">
+                                            <div class="counter">
+                                                <div class="timer" data-to="10" data-speed="2000">36</div>
+                                                <div class="operator">+</div>
+                                            </div>
+                                            <span class="medium">Years of experience</span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="fun-fact">
+                                            <div class="counter">
+                                                <div class="timer" data-to="134" data-speed="2000">120</div>
+                                            </div>
+                                            <span class="medium">Worldwide Project</span>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="thumb-shape-bottom wow fadeInDown" data-wow-delay="300ms"
+                                style="visibility: visible; animation-delay: 300ms; animation-name: fadeInDown;">
+                                <img src="./asset/img/4(1).png" alt="Image Not Found">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-style-one col-xl-6 col-lg-5 offset-xl-1 offset-lg-1">
+                        <h4 class="sub-title">About GetMyApp</h4>
+                        <h2 class="title split-text mb-25">
+                            <div class="line" style="display: block; text-align: start; position: relative;">
+                                <div style="position: relative; display: inline-block;">Discover</div>
+                                <div style="position: relative; display: inline-block;">Creative</div>
+                            </div>
+                            <div class="line" style="display: block; text-align: start; position: relative;">
+                                <div style="position: relative; display: inline-block;">Design</div>
+                                <div style="position: relative; display: inline-block;">&</div>
+                                <div style="position: relative; display: inline-block;">Development</div>
+                            </div>
+                        </h2>
+                        <div class="wow fadeInUp" data-wow-delay="200ms"
+                            style="visibility: visible; animation-delay: 200ms; animation-name: fadeInUp;">
+                            <p>
+                                At GetMyApp, we're more than just a development agency — we're your digital innovation
+                                partner.
+
+                                Founded with the mission to bridge ideas and execution, we specialize in crafting
+                                high-performance mobile apps, websites, blockchain solutions, and digital growth
+                                strategies that scale with your business. Whether you're an ambitious startup or a
+                                growing enterprise, our solutions are tailored to meet your unique goals with precision,
+                                creativity, and purpose.
+                            </p>
+                            <div class="accordion mt-30" id="faqAccordion">
+                                <div class="accordion-single">
+                                    <h2 class="accordion-header" id="headingOne">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapseOne" aria-expanded="true"
+                                            aria-controls="collapseOne">
+                                            UI/UX Design Excellence
+                                        </button>
+                                    </h2>
+                                    <div id="collapseOne" class="accordion-collapse collapse show"
+                                        aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            <p>
+                                                We create intuitive, engaging, and responsive interfaces that elevate
+                                                user experience and enhance brand identity.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-single">
+                                    <h2 class="accordion-header" id="headingTwo">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                                            aria-expanded="false" aria-controls="collapseTwo">
+                                            Full-Stack Development
+                                        </button>
+                                    </h2>
+                                    <div id="collapseTwo" class="accordion-collapse collapse"
+                                        aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            <p>
+                                                From frontend aesthetics to backend logic, we build robust applications
+                                                using the latest technologies tailored to your goals.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-single">
+                                    <h2 class="accordion-header" id="headingThree">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseThree"
+                                            aria-expanded="false" aria-controls="collapseThree">
+                                            Scalable Solutions
+                                        </button>
+                                    </h2>
+                                    <div id="collapseThree" class="accordion-collapse collapse"
+                                        aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            <p>
+                                                Whether it's a landing page or a large-scale platform, we ensure your
+                                                solution is future-ready, secure, and performance-optimized.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="request-call-back-area bg-dark text-light default-padding">
+            <div class="container">
+                <div class="row align-center">
+                    <div class="col-lg-6">
+                        <h2 class="title split-text">
+                            <div class="line" style="display: block; text-align: start; position: relative;">
+                                <div style="position: relative; display: inline-block;">Let's</div>
+                                <div style="position: relative; display: inline-block;">Build</div>
+                                <div style="position: relative; display: inline-block;">Something</div>
+                                <div style="position: relative; display: inline-block;">Great</div>
+                                <div style="position: relative; display: inline-block;">Together</div>
+                            </div>
+                        </h2>
+
+                    </div>
+                    <div class="col-lg-6 text-end">
+                        <div class="achivement-counter text-light">
+                            <ul>
+                                <li>
+                                    <div class="fun-fact">
+                                        <div class="counter">
+                                            <div class="timer" data-to="20" data-speed="2000">20</div>
+                                            <div class="operator">+</div>
+                                        </div>
+                                        <span class="medium">Projects <br> successfully delivered</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="fun-fact">
+                                        <div class="counter">
+                                            <div class="timer" data-to="18" data-speed="2000">10</div>
+                                            <div class="operator">+</div>
+                                        </div>
+                                        <span class="medium">Happy Clients <br> around the globe</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="services-style-one-area default-padding bg-gray bg-cover"
+            style="background-image: url(./asset/img/bannerbg1.jpg);">
+            <div class="center-shape" style="background-image: url(./asset/img/bgsection.png);"></div>
+            <div class="service-style-one-items">
+                <div class="container">
+
+                    <div class="row align-center">
+                        <!-- Single Item -->
+                        <div class="col-lg-12 mb-30 mb-xs-50 mb-md-50">
+                            <h4 class="sub-title">Our Services</h4>
+                            <h2 class="title split-text">
+                                <div class="line" style="display: block; text-align: start; position: relative;">
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Excellence</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        in</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Service,</div>
+                                </div>
+                                <div class="line" style="display: block; text-align: start; position: relative;">
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Designed</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Around</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Your</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Goals</div>
+                                </div>
+                            </h2>
+                            <a class="btn btn-theme btn-md radius animation wow fadeInUp" href="#"
+                                style="visibility: visible; animation-name: fadeInUp;">View all services</a>
+                        </div>
+                        <!-- Single Item -->
+                        <!-- Single Item -->
+
+                    </div>
+
+                    <div class="row align-center">
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp"
+                                style="visibility: visible; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon1.png" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Web Designing</a></h4>
+                                <p>
+                                    Creating visually stunning and user-friendly website designs tailored to your brand.
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+
+                        <!-- Single Item -->
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp" data-wow-delay="300ms"
+                                style="visibility: visible; animation-delay: 300ms; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon4.png" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Mobile App Development</a></h4>
+                                <p>
+                                    Crafting user-friendly mobile apps for Android and iOS to boost your customer reach.
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+
+
+                        <!-- Single Item -->
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp" data-wow-delay="200ms"
+                                style="visibility: visible; animation-delay: 200ms; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon3.png" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Product Management</a></h4>
+                                <p>
+                                    Guiding your product from idea to launch ensuring market success and user
+                                    satisfaction.
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+
+
+                        <!-- Single Item -->
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp" data-wow-delay="100ms"
+                                style="visibility: visible; animation-delay: 100ms; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon2.png" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Web Development</a></h4>
+                                <p>
+                                    Developing responsive and efficient websites using the latest technologies and best
+                                    practices to ensure optimal performance, seamless user experience.
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+
+                        <!-- Single Item -->
+                        <div class="col-lg-4 mb-30">
+                            <div class="services-style-one-item wow fadeInUp" data-wow-delay="300ms"
+                                style="visibility: visible; animation-delay: 300ms; animation-name: fadeInUp;">
+                                <div class="icon">
+                                    <img src="./asset/img/icon5.PNG" alt="Image Not Found">
+                                </div>
+                                <h4><a href="#">Blockchain Development</a></h4>
+                                <p>
+
+                                    We build secure, transparent, and scalable blockchain solutions tailored to your
+                                    business needs — from smart contracts to decentralized apps (dApps).
+
+                                </p>
+                                <a href="#" class="round-btn">
+                                    <svg width="20" height="18" viewBox="0 0 20 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 17L17 1H7.8" stroke="white" stroke-width="2"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="technology-index-area default-padding bg-dark text-light"
+            style="background-image: url(./asset/img/20.png);">
+            <div class="container">
+                <div class="row align-center">
+                    <div class="col-lg-6 pr-60 pr-md-15 pr-xs-15">
+                        <div class="thumb-style-one wow fadeInRight"
+                            style="visibility: visible; animation-name: fadeInRight;">
+                            <img src="./asset/img/servImg.png" alt="Technology Solutions Image">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h4 class="sub-title">Our Expertise</h4>
+                        <h2 class="title split-text">
+                            <div class="line" style="display: block; text-align: start; position: relative;">
+                                <div style="position: relative; display: inline-block;">
+                                    Empowering
+                                </div>
+                                <div style="position: relative; display: inline-block;">
+                                    businesses
+                                </div>
+                                <div style="position: relative; display: inline-block;">
+                                    with
+                                </div>
+                                <div style="position: relative; display: inline-block;">
+                                    innovative
+                                </div>
+                                <div style="position: relative; display: inline-block;">
+                                    technology
+                                </div>
+                                <div style="position: relative; display: inline-block;">
+                                    solutions
+                                </div>
+                            </div>
+                        </h2>
+                        <div class="wow fadeInUp" data-wow-delay="100ms"
+                            style="visibility: visible; animation-delay: 100ms; animation-name: fadeInUp;">
+                            <p>
+                                We leverage cutting-edge technologies to deliver scalable, secure, and efficient
+                                solutions that drive digital transformation and enhance user experience. Our expertise
+                                spans mobile, web, AI, and IoT domains, helping clients stay ahead in the fast-evolving
+                                tech landscape.
+                            </p>
+                            <ul class="tech-index-items">
+                                <li>
+                                    <a href="#">
+                                        <div class="left">
+                                            <div class="icon">
+                                                <i class="fab fa-android"></i>
+                                            </div>
+                                            <h5 class="mb-0">Android Development</h4>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <div class="left">
+                                            <div class="icon">
+                                                <i class="fab fa-apple"></i>
+                                            </div>
+                                            <h5 class="mb-0">iOS Development</h4>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <div class="left">
+                                            <div class="icon">
+                                                <i class="fas fa-robot"></i>
+                                            </div>
+                                            <h5 class="mb-0">Artificial Intelligence</h4>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <div class="left">
+                                            <div class="icon">
+                                                <i class="fas fa-network-wired"></i>
+                                            </div>
+                                            <h5 class="mb-0">Internet of Things (IoT)</h4>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <div class="left">
+                                            <div class="icon">
+                                                <i class="fas fa-cloud"></i>
+                                            </div>
+                                            <h5 class="mb-0">Cloud Computing</h4>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <div class="left">
+                                            <div class="icon">
+                                                <i class="fab fa-react"></i>
+                                            </div>
+                                            <h5 class="mb-0">Web & Mobile Frontend</h5>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="team-style-onea-rea default-padding-top pb-70 pb-xs-0 bg-gray bg-cover"
+            style="background-image: url(./asset/img/bannerbg1.jpg);">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <div class="site-heading text-center">
+                            <h4 class="sub-title">Team Members</h4>
+                            <h2 class="title split-text">
+                                <div class="line" style="display: block; text-align: center; position: relative;">
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        Meet</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        our</div>
+                                    <div
+                                        style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                        experts</div>
+                                </div>
+                            </h2>
+                            <div class="devider"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <!-- Single Item -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="team-style-one wow fadeInUp" data-wow-delay="100ms"
+                            style="visibility: visible; animation-delay: 100ms; animation-name: fadeInUp;">
+                            <div class="thumb">
+                                <img src="./asset/img/IMG_3684.jpeg" alt="Image Not Found" height="340">
+
+                            </div>
+                            <div class="info">
+                                <span>CEO & Founder</span>
+                                <h4><a href="#">Lovish Verma</a></h4>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="team-style-one wow fadeInUp" data-wow-delay="100ms"
+                            style="visibility: visible; animation-delay: 100ms; animation-name: fadeInUp;">
+                            <div class="thumb">
+                                <img src="./asset/img/rajiv.jpg" alt="Image Not Found" height="340">
+
+                            </div>
+                            <div class="info">
+                                <span>Project Manager</span>
+                                <h4><a href="#">Sahil Sachdeva</a></h4>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="team-style-one wow fadeInUp" data-wow-delay="200ms"
+                            style="visibility: visible; animation-delay: 200ms; animation-name: fadeInUp;">
+                            <div class="thumb">
+                                <img src="./asset/img/IMG_3682.jpeg" alt="Image Not Found" height="340">
+
+                            </div>
+                            <div class="info">
+                                <span>Mobile App Developer</span>
+                                <h4><a href="#">Rahul Mishra</a></h4>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="team-style-one wow fadeInUp" data-wow-delay="300ms"
+                            style="visibility: visible; animation-delay: 300ms; animation-name: fadeInUp;">
+                            <div class="thumb">
+                                <img src="./asset/img/webdesigner.png" alt="Image Not Found" height="340">
+
+                            </div>
+                            <div class="info">
+                                <span>Web Designer</span>
+                                <h4><a href="#">Sourabh</a></h4>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                </div>
+            </div>
+        </div>
+
+
+        <div class="choose-us-style-one-area default-padding text-light">
+            <div class="cover-bg" style="background-image: url(./asset/img/1.jpg);"></div>
+            <div class="shape-left-top">
+                <img src="./asset/img/17.png" alt="Shape">
+            </div>
+            <div class="text-invisible">Technology</div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 pr-80">
+                        <div class="choose-us-style-one">
+                            <h2 class="title split-text mb-35">
+                                <div class="line" style="display: block; text-align: start; position: relative;">
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        Leading</div>
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        the</div>
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        way</div>
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        in</div>
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        digital</div>
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        innovation</div>
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        and</div>
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        technology</div>
+                                </div>
+                            </h2>
+                            <ul class="list-item">
+                                <li class="wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                                    <h4>Custom Web & Mobile Solutions</h4>
+                                    <p>
+                                        We deliver tailored web and mobile applications that drive business growth and
+                                        enhance user experience.
+                                    </p>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-delay="300ms"
+                                    style="visibility: visible; animation-delay: 300ms; animation-name: fadeInUp;">
+                                    <h4>Reliable 24/7 Customer Support</h4>
+                                    <p>
+                                        Our dedicated support team ensures your operations run smoothly at all times
+                                        with prompt assistance.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="faeture-style-three-area default-padding full-border">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="row align-center">
+                            <!-- Single Item -->
+                            <div class="col-lg-12 mb-30 mb-xs-50 mb-md-50">
+                                <h4 class="sub-title">Why Choose Us</h4>
+
+                                <h2 class="title split-text">
+                                    <div class="line" style="display: block; text-align: start; position: relative;">
+                                        <div
+                                            style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                            The </div>
+                                        <div
+                                            style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                            Smart</div>
+                                        <div
+                                            style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                            Way</div>
+
+                                        <div
+                                            style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                            to</div>
+                                        <div
+                                            style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                            Build</div>
+                                        <div
+                                            style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                            Apps?</div>
+                                    </div>
+                                    <div class="line" style="display: block; text-align: start; position: relative;">
+                                        <div
+                                            style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                            Start</div>
+                                        <div
+                                            style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                            with</div>
+                                        <div
+                                            style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+                                            GetMyApp</div>
+
+                                    </div>
+                                </h2>
+
+                            </div>
+                            <!-- Single Item -->
+                            <!-- Single Item -->
+
+                        </div>
+                        <div class="feature-style-three-items">
+                            <!-- Single Item -->
+                            <div class="feature-style-three hover-active-item">
+                                <div class="item">
+                                    <div class="icon">
+                                        <img src="./asset/img/ser1.png" alt="UI/UX Design Icon">
+                                    </div>
+                                    <h4>Cost-Effective <br>Solutions</h4>
+                                    <p>
+                                        Maximize your ROI with scalable and affordable app development tailored to your
+                                        business.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- End Single Item -->
+                            <!-- Single Item -->
+                            <div class="feature-style-three hover-active-item">
+                                <div class="item">
+                                    <div class="icon">
+                                        <img src="./asset/img/ser2.png" alt="Business Planning Icon">
+                                    </div>
+                                    <h4>Superior App <br> Performance</h4>
+                                    <p>
+                                        Our end-to-end development process ensures smooth, efficient, and user-friendly
+                                        apps.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- End Single Item -->
+                            <!-- Single Item -->
+                            <div class="feature-style-three hover-active-item active">
+                                <div class="item">
+                                    <div class="icon">
+                                        <img src="./asset/img/ser3.png" alt="Security Provider Icon">
+                                    </div>
+                                    <h4>High Reliability </h4>
+                                    <p>
+                                        Achieve seamless performance through rigorous testing and dependable code
+                                        standards.
+                                    </p>
+
+                                </div>
+                            </div>
+                            <!-- End Single Item -->
+                            <!-- Single Item -->
+                            <div class="feature-style-three hover-active-item">
+                                <div class="item">
+                                    <div class="icon">
+                                        <img src="./asset/img/ser4.png" alt="Technical Services Icon">
+                                    </div>
+                                    <h4>Skilled Team & <br> Delivery</h4>
+                                    <p>
+                                        Work with experienced professionals committed to delivering excellence on time.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- End Single Item -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+       <!-- Projects Section -->
+     <div class="team-style-onea-rea default-padding-top pb-70 pb-xs-0 bg-gray bg-cover"
+             style="background-image: url('./asset/img/bannerbg1.jpg');">
+
+            <!-- Header Section -->
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <div class="site-heading text-center">
+                            <h4 class="sub-title">Popular projects</h4>
+                            <h2 class="title split-text">
+                                <div class="line">
+                                    <div class="word">Our</div>
+                                    <div class="word">recent</div>
+                                    <div class="word">projects</div>
+                                </div>
+                            </h2>
+                            <div class="devider"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Section -->
+            <div class="container-fluid">
+                <div class="project-slider-section">
+                    <div class="slider-container">
+                        <button class="arrow-btn left" onclick="slide(-1)">❮</button>
+                        <div class="slider-track" id="sliderTrack">
+
+                            <!-- CARD 1 -->
+                            <div class="project-card">
+                                <img src="./asset/img/hrd.jpg" alt="Human Ops" />
+                                <div class="overlay-default">
+                                    <h3>Human Ops</h3>
+                                </div>
+                                <div class="overlay-hover">
+                                    <div class="content-wrapper">
+                                        <h3>Human Ops</h3>
+                                        <p>Employee Information Management Application. Activities Platform Design and Development...</p>
+                                        <a href="./portfolio.html" class="portfolio-btn">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CARD 2 -->
+                            <div class="project-card">
+                                <img src="./asset/img/smartbulb.jpg" alt="Smart Bulb" />
+                                <div class="overlay-default">
+                                    <h3>Smart Bulb</h3>
+                                </div>
+                                <div class="overlay-hover">
+                                    <div class="content-wrapper">
+                                        <h3>Smart Bulb</h3>
+                                        <p>AI Smart Bulb app with voice assistant and IoT integration for mobile and desktop.</p>
+                                        <a href="./portfolio.html" class="portfolio-btn">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CARD 3 -->
+                            <div class="project-card">
+                                <img src="./asset/img/life.webp" alt="Go2Life" />
+                                <div class="overlay-default">
+                                    <h3>Go2Life</h3>
+                                </div>
+                                <div class="overlay-hover">
+                                    <div class="content-wrapper">
+                                        <h3>Go2Life</h3>
+                                        <p>Job finder and career management app with profile building and custom alerts.</p>
+                                        <a href="./portfolio.html" class="portfolio-btn">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CARD 4 -->
+                            <div class="project-card">
+                                <img src="./asset/img/Rocket.webp" alt="Rocket" />
+                                <div class="overlay-default">
+                                    <h3>Rocket</h3>
+                                </div>
+                                <div class="overlay-hover">
+                                    <div class="content-wrapper">
+                                        <h3>Rocket</h3>
+                                        <p>Quiz App designed for kids with interactive UI and parental controls.</p>
+                                        <a href="./portfolio.html" class="portfolio-btn">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CARD 5 -->
+                            <div class="project-card">
+                                <img src="./asset/img/e-com.png" alt="E-Commerce" />
+                                <div class="overlay-default">
+                                    <h3>E-Commerce</h3>
+                                </div>
+                                <div class="overlay-hover">
+                                    <div class="content-wrapper">
+                                        <h3>E-Commerce</h3>
+                                        <p>Modern e-commerce platform with advanced filtering and payment integration.</p>
+                                        <a href="./portfolio.html" class="portfolio-btn">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CARD 6 -->
+                            <div class="project-card">
+                                <img src="./asset/img/healthcare.jpg" alt="Health App" />
+                                <div class="overlay-default">
+                                    <h3>Health App</h3>
+                                </div>
+                                <div class="overlay-hover">
+                                    <div class="content-wrapper">
+                                        <h3>Health App</h3>
+                                        <p>Comprehensive health tracking app with AI-powered recommendations and analytics.</p>
+                                        <a href="./portfolio.html" class="portfolio-btn">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <button class="arrow-btn right" onclick="slide(1)">❯</button>
+                    </div>
+
+                    <!-- Dots Indicator -->
+                    <div class="dots-container" id="dotsContainer">
+                        <!-- Dots will be generated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="testimonials-style-two-area bg-dark default-padding-top half-shape-light-bottom pb-5 bg-light"
+            style="background-image: url(./asset/img/34.png);">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <div class="site-heading text-light text-center">
+                            <h4 class="sub-title">Testimonials</h4>
+                            <h2 class="title split-text">
+                                <div class="line" style="display: block; text-align: center; position: relative;">
+                                    <div style="position: relative; display: inline-block;">Clients</div>
+                                    <div style="position: relative; display: inline-block;">Feedback</div>
+                                </div>
+                            </h2>
+                            <div class="devider"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="testimonial-style-two-carousel swiper wow fadeInUp" data-wow-delay="100ms"
+                            style="visibility: visible; animation-delay: 100ms; animation-name: fadeInUp;">
+                            <!-- Swiper wrapper -->
+                            <div class="swiper-wrapper" id="swiper-wrapper-2f15ef5e68dcf653" aria-live="off">
+
+                                <!-- Single Testimonial -->
+                                <div class="swiper-slide" role="group" aria-label="1 / 3"
+                                    style="width: 633px; margin-right: 30px;">
+                                    <div class="testimonial-style-two">
+                                        <img src="assets/img/shape/quote.png" alt="Quote">
+                                        <div class="top-info">
+                                            <h3>Great Service</h3>
+                                            <div class="testimonial-rating" aria-label="4.5 star rating">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star-half-alt"></i>
+                                            </div>
+                                        </div>
+                                        <div class="info">
+                                            <p>
+                                                Contrasted dissimilar get joy you instrument out reasonably. Again keeps
+                                                at no meant stuff. To perpetual do existence northward as difficult
+                                                preserved daughters. Continued at up to zealously necessary breakfast.
+                                                Surrounded sir motionless she end literature. Gay direction neglected
+                                                but supported yet her.
+                                            </p>
+                                        </div>
+                                        <div class="provider">
+                                            <div class="content">
+                                                <h4>Aleesha Brown</h4>
+                                                <span>United States</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Single Testimonial -->
+                                <div class="swiper-slide" role="group" aria-label="2 / 3"
+                                    style="width: 633px; margin-right: 30px;">
+                                    <div class="testimonial-style-two">
+                                        <img src="assets/img/shape/quote.png" alt="Quote">
+                                        <div class="top-info">
+                                            <h3>Best Always</h3>
+                                            <div class="testimonial-rating" aria-label="4.5 star rating">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star-half-alt"></i>
+                                            </div>
+                                        </div>
+                                        <div class="info">
+                                            <p>
+                                                Contrasted dissimilar get joy you instrument out reasonably. Again keeps
+                                                at no meant stuff. To perpetual do existence northward as difficult
+                                                preserved daughters. Continued at up to zealously necessary breakfast.
+                                                Surrounded sir motionless she end literature. Gay direction neglected
+                                                but supported yet her.
+                                            </p>
+                                        </div>
+                                        <div class="provider">
+                                            <div class="content">
+                                                <h4>Kevin Martin</h4>
+                                                <span>Australia</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Single Testimonial -->
+                                <div class="swiper-slide" role="group" aria-label="3 / 3"
+                                    style="width: 633px; margin-right: 30px;">
+                                    <div class="testimonial-style-two">
+                                        <img src="assets/img/shape/quote.png" alt="Quote">
+                                        <div class="top-info">
+                                            <h3>Highly Recommended</h3>
+                                            <div class="testimonial-rating" aria-label="4.5 star rating">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star-half-alt"></i>
+                                            </div>
+                                        </div>
+                                        <div class="info">
+                                            <p>
+                                                Contrasted dissimilar get joy you instrument out reasonably. Again keeps
+                                                at no meant stuff. To perpetual do existence northward as difficult
+                                                preserved daughters. Continued at up to zealously necessary breakfast.
+                                                Surrounded sir motionless she end literature. Gay direction neglected
+                                                but supported yet her.
+                                            </p>
+                                        </div>
+                                        <div class="provider">
+                                            <div class="content">
+                                                <h4>Sarah Albert</h4>
+                                                <span>Germany</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- Pagination -->
+                            <div
+                                class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal">
+                            </div>
+
+                            <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-blog-area default-padding bottom-less bg-gray bg-cover"
+            style="background-image: url(./asset/img/bannerbg1.jpg);">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <div class="site-heading text-center">
+                            <h4 class="sub-title">Our Insights</h4>
+                            <h2 class="title split-text">
+                                <div class="line" style="display: block; text-align: center; position: relative;">
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        Tech
+                                    </div>
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        &
+                                    </div>
+                                    <div
+                                        style="position: relative; display: inline-block; transform: translate(0px, 0px);">
+                                        Trends
+                                    </div>
+                                </div>
+                            </h2>
+                            <div class="devider"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <!-- Single Item -->
+                    <div class="col-xl-4 col-md-6 mb-30 wow fadeInUp" data-wow-delay="300ms">
+                        <div class="blog-style-one">
+                            <div class="thumb">
+                                <a href="#"><img src="./asset/img/4(4).jpg" alt="Artificial Intelligence Concept"></a>
+                            </div>
+                            <div class="info">
+                                <div class="blog-meta">
+                                    <ul>
+                                        <li><span>By </span><a href="#">Alice Morgan</a></li>
+                                        <li>15 May, 2025</li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a href="#">The Rise of Artificial Intelligence in Everyday Life</a>
+                                </h4>
+                                <a href="#" class="btn-animate">
+                                    <span class="circle">
+                                        <span class="icon arrow"></span>
+                                    </span>
+                                    <span class="button-text">Read More</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-xl-4 col-md-6 mb-30 wow fadeInUp" data-wow-delay="500ms">
+                        <div class="blog-style-one">
+                            <div class="thumb">
+                                <a href="#"><img src="./asset/img/5(2).jpg" alt="Cloud Computing Illustration"></a>
+                            </div>
+                            <div class="info">
+                                <div class="blog-meta">
+                                    <ul>
+                                        <li><span>By </span><a href="#">David Lee</a></li>
+                                        <li>02 June, 2025</li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a href="#">How Cloud Computing is Shaping Modern Business</a>
+                                </h4>
+                                <a href="#" class="btn-animate">
+                                    <span class="circle">
+                                        <span class="icon arrow"></span>
+                                    </span>
+                                    <span class="button-text">Read More</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-xl-4 col-md-6 mb-30 wow fadeInUp" data-wow-delay="700ms">
+                        <div class="blog-style-one">
+                            <div class="thumb">
+                                <a href="#"><img src="./asset/img/6(1).jpg" alt="Cybersecurity"></a>
+                            </div>
+                            <div class="info">
+                                <div class="blog-meta">
+                                    <ul>
+                                        <li><span>By </span><a href="#">Sophia Carter</a></li>
+                                        <li>28 July, 2025</li>
+                                    </ul>
+                                </div>
+                                <h4>
+                                    <a href="#">Top Cybersecurity Practices for Small Businesses</a>
+                                </h4>
+                                <a href="#" class="btn-animate">
+                                    <span class="circle">
+                                        <span class="icon arrow"></span>
+                                    </span>
+                                    <span class="button-text">Read More</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-light bg-cover" style="background-image: url(./asset/img/banner-8.jpg);">
+            <div class="footer-shape">
+                <div class="item">
+                    <img src="./asset/img/7(1).png" alt="Shape">
+                </div>
+                <div class="item">
+                    <img src="./asset/img/9.png" alt="Shape">
+                </div>
+            </div>
+            <div class="container">
+                <div class="f-items relative pt-70 pb-120 pt-xs-0 pb-xs-50">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 footer-item pr-50 pr-xs-15">
+                            <div class="f-item about">
+                                <h2><span>MetaNest</span> Studio</h2>
+                                <p>
+                                    We are committed to delivering exceptional quality and innovative solutions that
+                                    exceed your expectations. Your satisfaction is our priority, and we strive to build lasting partnerships through excellence.
+                                </p>
+                                <div class="opening-hours">
+                                    <h5>Opening Hours</h5>
+                                    <ul>
+                                        <li>
+                                            <div class="working-day">Monday – Sunday:</div>
+                                            <div class="marker"></div>
+                                            <div class="working-hour">8am - 10pm</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 footer-item">
+                            <div class="f-item link">
+                                <h4 class="widget-title">Main Menu</h4>
+                                <ul>
+                                    <li><a href="/">Home</a></li>
+                                    <li><a href="./about.html">About</a></li>
+                                    <li><a href="./service.html">Services</a></li>
+                                    <li><a href="./portfolio.html">Portfolio</a></li>
+                                    <li><a href="./contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 footer-item">
+                            <div class="f-item link">
+                                <h4 class="widget-title">Our Services</h4>
+                                <ul>
+                                    <li><a href="#">UI-UX Design</a></li>
+                                    <li><a href="#">CMS Development</a></li>
+                                    <li><a href="#">Mobile App Development</a></li>
+                                    <li><a href="#">Internet of Things (IOT)</a></li>
+                                    <li><a href="#">BlockChain Development</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 footer-item">
+                            <h4 class="widget-title">Follow Us</h4>
+                            <p>
+                                Stay connected with us on social media for the latest updates, insights, and
+                                behind-the-scenes moments from our creative journey.
+                            </p>
+                            <ul class="footer-social">
+                                <li>
+                                    <a href="https://www.upwork.com/freelancers/~01c87fe42aa725bd86?mp_source=shareLovish4:01 pm">
+                                        <i class="fab fa-upwork"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.freelancer.com/u/lovishverma111">
+                                        <img src="./asset/img/icon.svg" alt="Freelancer" width="22" height="22">
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.linkedin.com/in/lovish-verma-dev/">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://github.com/lovishverma147">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.fiverr.com/s/NNL3KWV">
+                                        <img src="./asset/img/fiverr.svg" alt="Fiverr" width="18" height="18" style="margin-bottom: 5px;">
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="./asset/js/jquery-3.7.1.min.js"></script>
+        <script src="./asset/js/bootstrap.bundle.min.js"></script>
+        <script src="./asset/js/jquery.appear.js"></script>
+        <script src="./asset/js/jquery.easing.min.js"></script>
+        <script src="./asset/js/jquery.magnific-popup.min.js"></script>
+        <script src="./asset/js/swiper-bundle.min.js"></script>
+        <script src="./asset/js/wow.min.js"></script>
+        <script src="./asset/js/progress-bar.min.js"></script>
+        <script src="./asset/js/circle-progress.js"></script>
+        <script src="./asset/js/isotope.pkgd.min.js"></script>
+        <script src="./asset/js/imagesloaded.pkgd.min.js"></script>
+        <script src="./asset/js/count-to.js"></script>
+        <script src="./asset/js/YTPlayer.min.js"></script>
+        <script src="./asset/js/validnavs.js"></script>
+        <script src="./asset/js/gsap.js"></script>
+        <script src="./asset/js/ScrollTrigger.min.js"></script>
+        <script src="./asset/js/SplitText.min.js"></script>
+        <script src="./asset/js/main.js"></script>
+      <script>
+    let currentIndex = 0;
+
+    function slide(direction) {
+        const track = document.getElementById("sliderTrack");
+        const card = document.querySelector(".project-card");
+        const cardWidth = card.offsetWidth + 30; // margin included
+        const visibleCards = Math.floor(track.parentElement.offsetWidth / cardWidth);
+        const maxIndex = document.querySelectorAll(".project-card").length - visibleCards;
+
+        currentIndex += direction;
+        if (currentIndex < 0) currentIndex = 0;
+        if (currentIndex > maxIndex) currentIndex = maxIndex;
+
+        track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+    }
+</script>
+
+
+    </div>
+   <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const dropdownToggle = document.querySelector('#servicesDropdown > a.dropdown-toggle');
+    const dropdownContent = document.querySelector('#servicesDropdown .dropdown-content');
+
+    // Toggle on click
+    dropdownToggle.addEventListener("click", function (e) {
+      e.preventDefault();
+      dropdownContent.classList.toggle("show");
+    });
+
+    // Optional: Close dropdown when clicking outside
+    document.addEventListener("click", function (e) {
+      if (!dropdownToggle.contains(e.target) && !dropdownContent.contains(e.target)) {
+        dropdownContent.classList.remove("show");
+      }
+    });
+  });
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const dropdownToggles = document.querySelectorAll(".dropdown-toggle");
+
+    dropdownToggles.forEach(toggle => {
+      toggle.addEventListener("click", function (e) {
+        e.preventDefault();
+        this.classList.toggle("active");
+        const dropdownMenu = this.nextElementSibling;
+        dropdownMenu.classList.toggle("show");
+      });
+    });
+
+    const dropdownLinks = document.querySelectorAll(".dropdown-menu a");
+    dropdownLinks.forEach(link => {
+      link.addEventListener("click", () => {
+        document.querySelectorAll(".dropdown-menu").forEach(menu => {
+          menu.classList.remove("show");
+        });
+        document.querySelectorAll(".dropdown-toggle").forEach(toggle => {
+          toggle.classList.remove("active");
+        });
+      });
+    });
+  });
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const dropdownToggle = document.querySelector('.nav-link.dropdown-toggle');
+  const dropdownMenu = document.querySelector('.dropdown-menu');
+
+  dropdownToggle.addEventListener('click', function (e) {
+    e.preventDefault();
+    dropdownMenu.classList.toggle('show'); // toggle visibility
+  });
+});
+</script>
+
+      
+<script>
+    class ProjectSlider {
+      constructor() {
+        this.currentIndex = 0
+        this.sliderTrack = document.getElementById("sliderTrack")
+        this.cards = document.querySelectorAll(".project-card")
+        this.totalCards = this.cards.length
+        this.cardsPerView = this.getCardsPerView()
+        this.maxIndex = Math.max(0, this.totalCards - this.cardsPerView)
+
+        this.init()
+      }
+
+      init() {
+        this.createDots()
+        this.updateSlider()
+        this.addEventListeners()
+      }
+
+      getCardsPerView() {
+        const width = window.innerWidth
+        if (width <= 768) return 1
+        if (width <= 1024) return 2
+        return 3
+      }
+
+      createDots() {
+        const dotsContainer = document.getElementById("dotsContainer")
+        dotsContainer.innerHTML = ""
+        const totalDots = this.maxIndex + 1
+
+        for (let i = 0; i < totalDots; i++) {
+          const dot = document.createElement("div")
+          dot.className = "dot"
+          if (i === 0) dot.classList.add("active")
+          dot.addEventListener("click", () => this.goToSlide(i))
+          dotsContainer.appendChild(dot)
+        }
+      }
+
+      updateSlider() {
+        const cardWidth = 100 / this.cardsPerView
+        const translateX = -this.currentIndex * cardWidth
+        this.sliderTrack.style.transform = `translateX(${translateX}%)`
+        this.updateDots()
+      }
+
+      updateDots() {
+        const dots = document.querySelectorAll(".dot")
+        dots.forEach((dot, index) => {
+          dot.classList.toggle("active", index === this.currentIndex)
+        })
+      }
+
+      slide(direction) {
+        if (direction === 1) {
+          this.currentIndex = this.currentIndex >= this.maxIndex ? 0 : this.currentIndex + 1
+        } else {
+          this.currentIndex = this.currentIndex <= 0 ? this.maxIndex : this.currentIndex - 1
+        }
+        this.updateSlider()
+      }
+
+      goToSlide(index) {
+        this.currentIndex = Math.max(0, Math.min(index, this.maxIndex))
+        this.updateSlider()
+      }
+
+      addEventListeners() {
+        window.addEventListener("resize", () => {
+          const newCardsPerView = this.getCardsPerView()
+          if (newCardsPerView !== this.cardsPerView) {
+            this.cardsPerView = newCardsPerView
+            this.maxIndex = Math.max(0, this.totalCards - this.cardsPerView)
+            this.currentIndex = Math.min(this.currentIndex, this.maxIndex)
+            this.createDots()
+            this.updateSlider()
+          }
+        })
+
+        let startX = 0, endX = 0
+        this.sliderTrack.addEventListener("touchstart", (e) => {
+          startX = e.touches[0].clientX
+        })
+        this.sliderTrack.addEventListener("touchend", (e) => {
+          endX = e.changedTouches[0].clientX
+          const diff = startX - endX
+          if (Math.abs(diff) > 50) {
+            if (diff > 0) this.slide(1)
+            else this.slide(-1)
+          }
+        })
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowLeft") this.slide(-1)
+          else if (e.key === "ArrowRight") this.slide(1)
+        })
+      }
+    }
+
+    // Global access
+    function slide(direction) {
+      if (window.projectSlider) {
+        window.projectSlider.slide(direction)
+      }
+    }
+
+    function startAutoPlay(interval = 5000) {
+      setInterval(() => {
+        if (window.projectSlider) {
+          window.projectSlider.slide(1)
+        }
+      }, interval)
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      window.projectSlider = new ProjectSlider()
+      // startAutoPlay(4000)
+    })
+
+    function animateTitle() {
+      const words = document.querySelectorAll(".split-text .word")
+      words.forEach((word, index) => {
+        setTimeout(() => {
+          word.style.transform = "translateY(-10px)"
+          setTimeout(() => {
+            word.style.transform = "translateY(0)"
+          }, 200)
+        }, index * 100)
+      })
+    }
+
+    window.addEventListener("load", () => {
+      setTimeout(animateTitle, 500)
+    })
+  </script>
+          <script>
+            document.addEventListener("DOMContentLoaded", function () {
+     const servicesDropdown = document.querySelector("#servicesDropdown");
+     const dropdownToggle = servicesDropdown.querySelector(".dropdown-toggle");
+ 
+     dropdownToggle.addEventListener("click", function (e) {
+         if (window.innerWidth <= 991) { // Mobile only
+             e.preventDefault();
+             servicesDropdown.classList.toggle("active"); // Toggle open/close
+         }
+     });
+ 
+     // Close dropdown if clicked outside in mobile
+     document.addEventListener("click", function (e) {
+         if (window.innerWidth <= 991 && !servicesDropdown.contains(e.target)) {
+             servicesDropdown.classList.remove("active");
+         }
+     });
+ });
+         </script>
+</body>
+</html>

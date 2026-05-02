@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="">
+    <title>Get My App</title>
+    <link rel="shortcut icon" href="./asset/img/favicon.png" type="image/x-icon">
+    <link href="./asset/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./asset/css/font-awesome.min.css" rel="stylesheet">
+    <link href="./asset/css/themify-icons.css" rel="stylesheet">
+    <link href="./asset/css/elegant-icons.css" rel="stylesheet">
+    <link href="./asset/css/flaticon-set.css" rel="stylesheet">
+    <link href="./asset/css/magnific-popup.css" rel="stylesheet">
+    <link href="./asset/css/swiper-bundle.min.css" rel="stylesheet">
+    <link href="./asset/css/animate.css" rel="stylesheet">
+    <link href="./asset/css/validnavs.css" rel="stylesheet">
+    <link href="./asset/css/helper.css" rel="stylesheet">
+    <link href="./asset/css/unit-test.css" rel="stylesheet">
+    <link href="./asset/css/style.css" rel="stylesheet">
+    <link href="./style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #3b82f6;
+            --secondary-color: #10b981;
+            --secondary-dark: #059669;
+            --accent-color: #f59e0b;
+            --dark-bg: #0f172a;
+            --dark-secondary: #1e293b;
+            --light-bg: #f8fafc;
+            --light-secondary: #f1f5f9;
+            --text-primary: #0f172a;
+            --text-secondary: #64748b;
+            --text-light: #94a3b8;
+            --white: #ffffff;
+            --gradient-primary: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            --gradient-secondary: linear-gradient(135deg, var(--secondary-color), var(--secondary-dark));
+            --shadow-light: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-medium: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-heavy: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .navbar {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+}
+
+
+.contact-button {
+    background-color: #007bff;
+  color: var(--white);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px; /* Smooth rounded edges like your image */
+  font-size: 16px;
+  font-weight: 600; /* Bold text */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-light);
+  display: inline-block; /* Make sure it's visible */
+}
+
+.contact-button:hover {
+    background-color: #0056b3;
+}
+
+        @media (min-width: 992px) {
+            .contact-button {
+                display: inline-block;
+            }
+        }
+
+        .contact-button a {
+            color: var(--white);
+            text-decoration: none;
+            display: block;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            overflow-x: hidden;
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            background: var(--white) !important;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand h2 {
+            color: var(--text-primary) !important;
+            font-weight: 700;
+        }
+
+        .navbar-brand span {
+            color: var(--primary-color) !important;
+        }
+
+        .navbar-nav .nav-link {
+            color: var(--text-primary) !important;
+            font-weight: 100;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--primary-color) !important;
+        }
+
+        .custom-dropdown {
+  position: relative;
+  list-style: none;
+}
+
+.dropdown-toggle {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 15px;
+  display: inline-block;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 2;
+  position: relative;
+}
+
+/* Dropdown content starts hidden */
+.dropdown-content {
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 0;
+  background-color: #fff;
+  padding: 15px 20px;
+  width: 600px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+  border-radius: 5px;
+  display: none; /* fully hidden by default */
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 30px;
+  transition: all 0.3s ease;
+}
+
+/* Show dropdown only when .active class added */
+.custom-dropdown.active .dropdown-content {
+    display: grid; /* or block for mobile */
+}
+@media (max-width: 991px) {
+    .custom-dropdown.active .dropdown-content {
+        display: block;
+    }
+}
+
+/* Desktop hover behavior */
+@media (min-width: 992px) {
+    .custom-dropdown:hover .dropdown-content {
+        display: grid; /* two-column layout */
+    }
+}
+
+
+
+/* Dropdown links */
+.dropdown-content a {
+  display: block;
+  white-space: nowrap;
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 10px;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+/* Arrow before each link */
+.dropdown-content a::before {
+  content: '›';
+  margin-right: 6px;
+  color: #111;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+/* Hover effects */
+.dropdown-content a:hover,
+.dropdown-content a:focus,
+.dropdown-content a:active {
+  color: #007bff;
+}
+
+.dropdown-content a:hover::before,
+.dropdown-content a:focus::before,
+.dropdown-content a:active::before {
+  color: #007bff;
+}
+
+.dropdown-arrow {
+  transition: transform 0.3s ease;
+}
+
+.custom-dropdown.active .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 991px) {
+  .contact-button {
+    display: none;
+  }
+
+  .dropdown-content {
+    position: static;
+    width: auto;
+    box-shadow: none;
+    background: transparent;
+    padding: 0 15px;
+    grid-template-columns: 1fr;
+    left: auto;
+    top: auto;
+  }
+
+  .dropdown-content a {
+    color: var(--text-primary);
+    padding: 8px 0;
+  }
+
+  .dropdown-content a::before {
+    content: '- ';
+  }
+
+  .custom-dropdown .dropdown-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-primary);
+  }
+}
+
+@media (max-width: 991px) {
+    .dropdown-content {
+        background-color: #f2f7fc;; /* matches screenshot container color */
+        padding: 10px 15px;
+        border-radius: 6px;
+    }
+
+    .dropdown-content a {
+        font-size: 13px;
+        font-weight: 600;
+        padding: 10px 0;
+        color: #000;
+        background: none; /* remove per-link background */
+    }
+
+    .dropdown-content a::before {
+        content: '›';
+    }
+}
+
+
+
+
+        /* Footer */
+        footer {
+         
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-primary);
+            opacity: 0.03;
+        }
+
+        footer h2 span {
+            color: var(--primary-light) !important;
+        }
+
+        footer .widget-title {
+            color: var(--white) !important;
+            font-weight: 700;
+        }
+
+        footer a {
+            color: var(--text-light) !important;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--primary-light) !important;
+        }
+
+        .footer-social li a {
+            background: rgba(255, 255, 255, 0.1) !important;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .footer-social li a:hover {
+            background: var(--gradient-primary) !important;
+            border-color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .container {
+                padding: 0 1rem;
+            }
+
+            .portfolio-card {
+                height: 350px;
+            }
+
+            .section-header {
+                margin-bottom: 3rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .breadcrumb {
+                padding: 0.5rem 1.5rem;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--dark-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 4px solid rgba(37, 99, 235, 0.2);
+            border-top: 4px solid var(--primary-color);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Scroll to top button */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            border: none;
+            border-radius: 50%;
+            color: var(--white);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-heavy);
+        }
+    </style>
+
+</head>
+
+
+<body cz-shortcut-listen="true">
+    <div class="wrapper">
+
+        <div id="preloader" style="display: none;">
+            <div class="tranzi-loader-inner">
+                <div class="tranzi-loader">
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                    <span class="tranzi-loader-item"></span>
+                </div>
+            </div>
+        </div>
+
+        <header>
+
+            <nav class="navbar mobile-sidenav navbar-sticky
+navbar-default validnavs navbar-fixed dark on menu-center no-full
+sticked" style="position: fixed; top: 0; left: 0; width: 100%;
+z-index: 999; background-color: #fff;">
+                <div class="container d-flex justify-content-between
+align-items-center">
+
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                            <i class="fa fa-bars"></i>
+                        </button>
+                        <a class="navbar-brand" href="/">
+                            <h2 class="mb-0" style="font-size:
+24px;"><span style="
+color:var(--color-primary);">METANEST</span> STUDIO</h2>
+                            <!-- <img src="./asset/img/logo.png"
+class="logo" alt="Logo"> -->
+                        </a>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbar-menu">
+
+                        <div class="collapse-header">
+                            <!-- <img src="./asset/img/logo.png"
+alt="Logo"> -->
+                            <button type="button" class="navbar-toggle" data-toggle="collapse"
+                                data-target="#navbar-menu">
+                                <i class="bi bi-x"></i>
+
+                            </button>
+                        </div>
+
+
+                        <ul class="nav navbar-nav navbar-center" data-in="fadeInDown" data-out="fadeOutUp">
+
+                            <li class="">
+                                <a href="/">Home</a>
+                            </li>
+
+                            <li class="">
+                                <a href="./about.html">About</a>
+                            </li>
+
+                            <li class="custom-dropdown" id="servicesDropdown">
+                                <a href="#" class="dropdown-toggle">
+                                    Services <i class="fas fa-chevron-down
+dropdown-arrow"></i>
+
+                                </a>
+                                <div class="dropdown-content">
+                                    <a href="./service.html">Mobile App
+                                        Development</a>
+                                    <a href="./service.html">iOS App
+                                        Development</a>
+                                    <a href="./service.html">CMS
+                                        Development</a>
+                                    <a href="./service.html">Internet of
+                                        Things (IoT)</a>
+                                    <a href="./service.html">Block Chain
+                                        App Development</a>
+                                    <a href="./service.html">UI-UX
+                                        Design</a>
+                                    <a href="./service.html">Web
+                                        Development</a>
+                                    <a href="./service.html">AR VR App
+                                        Development</a>
+                                    <a href="./service.html">Android App
+                                        Development</a>
+                                </div>
+                            </li>
+
+
+
+
+                            <li class="">
+                                <a href="./portfolio.html">
+                                    Portfolio</a>
+                            </li>
+                            <li class="">
+                                <a href="./blog.html">
+                                    Blog</a>
+                            </li>
+                            <li><a href="./contact.html">contact</a></li>
+                        </ul>
+                    </div>
+
+                    <button class="contact-button">
+                        <a href="./contact.html">Get in Touch</a>
+                    </button>
+
+
+                </div>
+                <div class="overlay-screen"></div>
+            </nav>
+        </header>
+
+        <div class="breadcrumb-area bg-cover shadow theme-hard
+text-center text-light" style="background-image: url(./asset/img/8.jpg); margin-top:
+113px;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <h1>About Us</h1>
+                        <ul class="breadcrumb">
+                            <li><a href="#"><i class="fas fa-home"></i>
+                                    Home</a></li>
+                            <li>About</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-style-three-area overflow-hidden bg-gray
+default-padding-top shape-light-bottom">
+            <div class="shape-right-bottom-actual">
+                <img src="./asset/img/51.png" alt="Decorative Shape">
+            </div>
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-6 about-style-three">
+                        <h2 class="title split-text">
+                            <div class="line" style="display: block;
+text-align: start; position: relative;">
+                                <div style="position: relative; display:
+inline-block;">
+                                    Discover</div>
+                                <div style="position: relative; display:
+inline-block;">
+                                    Creative</div>
+                            </div>
+                            <div class="line" style="display: block;
+text-align: start; position: relative;">
+                                <div style="position: relative; display:
+inline-block;">
+                                    Design</div>
+                                <div style="position: relative; display:
+inline-block;">
+                                    &amp;</div>
+                                <div style="position: relative; display:
+inline-block;">
+                                    & Development</div>
+                            </div>
+                        </h2>
+                        <div class="thumb mt-50 mt-xs-30">
+                            <img src="./asset/img/9.jpg" alt="Innovative
+Technology">
+                            <div class="experience wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                                <h2><strong>10+</strong> Years of
+                                    Excellence</h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 offset-lg-1 about-style-three">
+                        <div class="fun-fact-box mb-30">
+                            <div class="fun-fact">
+                                <div class="counter">
+                                    <div class="timer" data-to="10" data-speed="2000">56</div>
+                                </div>
+                                <span class="medium">Active
+                                    Clients</span>
+                            </div>
+                            <div class="fun-fact">
+                                <div class="counter">
+                                    <div class="timer" data-to="865" data-speed="2000">865</div>
+                                </div>
+                                <span class="medium">Data Sources
+                                    Processed</span>
+                            </div>
+                        </div>
+                        <p class="wow fadeInUp" style="visibility:
+visible; animation-name: fadeInUp;">
+                            We are committed to delivering cutting-edge
+                            solutions tailored to meet your business needs.
+                            Our team combines innovation with expertise
+                            to help you succeed in an ever-evolving
+                            technological landscape.
+                        </p>
+                        <div class="mt-50 mt-xs-30">
+                            <div class="list-item-style-two wow
+fadeInUp" style="visibility: visible;
+animation-name: fadeInUp;">
+                                <div class="number"><i class="fas
+fa-check"></i></div>
+                                <div class="info">
+                                    <h4>Planning &amp; Strategy</h4>
+                                    <p>
+                                        We develop clear, actionable
+                                        strategies to guide your projects from concept to
+                                        success with precision and
+                                        foresight.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="list-item-style-two wow
+fadeInUp" data-wow-delay="500ms" style="visibility: visible;
+animation-delay: 500ms; animation-name: fadeInUp;">
+                                <div class="number"><i class="fas
+fa-check"></i></div>
+                                <div class="info">
+                                    <h4>Global Reach</h4>
+                                    <p>
+                                        Our services span across
+                                        continents, delivering reliable solutions with
+                                        worldwide coverage and local
+                                        expertise.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="company-autor mb-5">
+                            <div class="left-info">
+                                <div class="author-thumb" style="width: 85px; height: 75px;
+overflow: hidden; border-radius: 50%; display: flex; align-items:
+center; justify-content: center;">
+                                    <img src="./asset/img/IMG_3684.jpeg" alt="Alex Martinez - Managing Director" style="width: 100%; height:
+100%; object-fit: cover;">
+                                </div>
+                                <div class="content">
+                                    <h4>Lovish Varma</h4>
+                                    <span>Managing Director</span>
+                                </div>
+                            </div>
+                            <div class="right-info">
+                                <img src="./asset/img/signature.png" alt="Signature">
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-light bg-cover" style="background-image: url(./asset/img/banner-8.jpg);">
+            <div class="footer-shape">
+                <div class="item">
+                    <img src="./asset/img/7(1).png" alt="Shape">
+                </div>
+                <div class="item">
+                    <img src="./asset/img/9.png" alt="Shape">
+                </div>
+            </div>
+            <div class="container">
+                <div class="f-items relative pt-70 pb-120 pt-xs-0
+pb-xs-50">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 footer-item pr-50
+pr-xs-15">
+                            <div class="f-item about">
+                                <h2><span>MetaNest</span> Studio</h2>
+                                <p>
+                                    We are committed to delivering
+                                    exceptional quality and innovative solutions that
+                                    exceed your expectations. Your
+                                    satisfaction is our priority, and we strive to build lasting
+                                    partnerships through excellence.
+                                </p>
+                                <div class="opening-hours">
+                                    <h5>Opening Hours</h5>
+                                    <ul>
+                                        <li>
+                                            <div class="working-day">Monday – Sunday:</div>
+                                            <div class="marker"></div>
+                                            <div class="working-hour">8am - 10pm</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 footer-item">
+                            <div class="f-item link">
+                                <h4 class="widget-title">Main Menu</h4>
+                                <ul>
+                                    <li><a href="/">Home</a></li>
+                                    <li><a href="./about.html">About</a></li>
+                                    <li><a href="./service.html">Services</a></li>
+                                    <li><a href="./portfolio.html">Portfolio</a></li>
+                                    <li><a href="./contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6 footer-item">
+                            <div class="f-item link">
+                                <h4 class="widget-title">Our
+                                    Services</h4>
+                                <ul>
+                                    <li><a href="#">UI-UX
+                                            Design</a></li>
+                                    <li><a href="#">CMS
+                                            Development</a></li>
+                                    <li><a href="#">Mobile App
+                                            Development</a></li>
+                                    <li><a href="#">Internet of Things
+                                            (IOT)</a></li>
+                                    <li><a href="#">BlockChain
+                                            Development</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 footer-item">
+                            <h4 class="widget-title">Follow Us</h4>
+                            <p>
+                                Stay connected with us on social media
+                                for the latest updates, insights, and
+                                behind-the-scenes moments from our
+                                creative journey.
+                            </p>
+                            <ul class="footer-social">
+                                <li>
+                                    <a href="https://www.upwork.com/freelancers/~01c87fe42aa725bd86?mp_source=shareLovish4:01
+pm">
+                                        <i class="fab fa-upwork"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.freelancer.com/u/lovishverma111">
+                                        <img src="./asset/img/icon.svg" alt="Freelancer" width="22" height="22">
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.linkedin.com/in/lovish-verma-dev/">
+                                        <i class="fab
+fa-linkedin-in"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://github.com/lovishverma147">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.fiverr.com/s/NNL3KWV">
+                                        <img src="./asset/img/fiverr.svg" alt="Fiverr" width="18" height="18"
+                                            style="margin-bottom: 5px;">
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="./asset/js/jquery-3.7.1.min.js"></script>
+        <script src="./asset/js/bootstrap.bundle.min.js"></script>
+        <script src="./asset/js/jquery.appear.js"></script>
+        <script src="./asset/js/jquery.easing.min.js"></script>
+        <script src="./asset/js/jquery.magnific-popup.min.js"></script>
+        <script src="./asset/js/swiper-bundle.min.js"></script>
+        <script src="./asset/js/wow.min.js"></script>
+        <script src="./asset/js/progress-bar.min.js"></script>
+        <script src="./asset/js/circle-progress.js"></script>
+        <script src="./asset/js/isotope.pkgd.min.js"></script>
+        <script src="./asset/js/imagesloaded.pkgd.min.js"></script>
+        <script src="./asset/js/count-to.js"></script>
+        <script src="./asset/js/YTPlayer.min.js"></script>
+        <script src="./asset/js/validnavs.js"></script>
+        <script src="./asset/js/gsap.js"></script>
+        <script src="./asset/js/ScrollTrigger.min.js"></script>
+        <script src="./asset/js/SplitText.min.js"></script>
+        <script src="./asset/js/main.js"></script>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+     const servicesDropdown = document.querySelector("#servicesDropdown");
+     const dropdownToggle = servicesDropdown.querySelector(".dropdown-toggle");
+ 
+     dropdownToggle.addEventListener("click", function (e) {
+         if (window.innerWidth <= 991) { // Mobile only
+             e.preventDefault();
+             servicesDropdown.classList.toggle("active"); // Toggle open/close
+         }
+     });
+ 
+     // Close dropdown if clicked outside in mobile
+     document.addEventListener("click", function (e) {
+         if (window.innerWidth <= 991 && !servicesDropdown.contains(e.target)) {
+             servicesDropdown.classList.remove("active");
+         }
+     });
+ });
+         </script>
+    </div>
+</body>
+
+</html>
